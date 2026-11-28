@@ -74,8 +74,7 @@ export function md(r, quelltext, f) {
     return z ? `<span class="m" data-z="${k}">${html(z, f)}</span>` : k;
   });
   s = s.replace(/\[(q\d+)\]/g, (_, q) => `<a class="ref" href="#${q}" aria-label="Quelle ${q.slice(1)}">${q.slice(1)}</a>`);
-  s = s.replace(/\*\*([^*]*Baby[^*]*)\*\*/g, '<strong class="kind-hinweis">$1</strong>');
-  s = s.replace(/Baby-Portion(en)?/g, (w) => `<span class="kind-wort" data-n="${w.endsWith('en') ? 'p' : 's'}">${w}</span>`);
+  s = s.replace(/\*\*([^*]*Kinder[^*]*)\*\*/g, '<strong class="kind-hinweis">$1</strong>');
   return marked.parse(s);
 }
 

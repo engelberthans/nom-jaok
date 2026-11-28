@@ -256,7 +256,7 @@ kcal_pro_portion: 719
 ## Zubereitung kurz
 
 1. Kartoffeln und Brokkoli dämpfen, grob stampfen.
-2. Mit Ei, Haferflocken und Gewürzen mischen, Baby-Bratlinge abnehmen.
+2. Mit Ei, Haferflocken und Gewürzen mischen, Kinder-Bratlinge abnehmen.
 3. Rest salzen, Käse unter, Bratlinge formen.
 4. 25 Min bei 200 °C backen, nach 15 Min wenden; dazu Joghurt-Dip und Salat.
 
@@ -265,9 +265,9 @@ kcal_pro_portion: 719
 1. {{kartoffeln_mehlig}} schälen, vierteln, Dampfgarer 100 °C 18–20 Min; {{brokkoli}} in kleinen Röschen die letzten 6 Min dazu [q14].
 2. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
 3. Kartoffeln und Brokkoli grob stampfen, etwas abkühlen lassen. {{eier}}, {{haferflocken}}, {{muskat}} und {{pfeffer}} untermischen.
-4. **Baby-Portion abnehmen:** 2–3 kleine Bratlinge formen.
+4. **Kinderportion abnehmen:** 2–3 kleine Bratlinge formen.
 5. Restliche Masse mit {{salz}} und {{kaese_gerieben}} mischen, 8–10 Bratlinge formen, alle aufs Blech, mit {{rapsoel}} bestreichen.
-6. 25 Min backen, nach 15 Min wenden. {{joghurt}} mit gehackten {{kraeuter_frisch}} verrühren (Baby-Teil vorher abnehmen). Mit {{gruener_salat}} servieren.
+6. 25 Min backen, nach 15 Min wenden. {{joghurt}} mit gehackten {{kraeuter_frisch}} verrühren (Teil für die Kinderportion vorher abnehmen). Mit {{gruener_salat}} servieren.
 
 ## Nährstoffe
 

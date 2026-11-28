@@ -245,11 +245,6 @@ const abschnitte = [
       el.querySelector('.stufe-alt').hidden = an;
     });
     document.querySelector('.kind-label').textContent = stufe.label;
-    const babyWort = stufe.id === 's1' || stufe.id === 's2';
-    document.querySelectorAll('.kind-wort').forEach((el) => {
-      el.textContent = babyWort ? (el.dataset.n === 'p' ? 'Baby-Portionen' : 'Baby-Portion') : (el.dataset.n === 'p' ? 'Kinderportionen' : 'Kinderportion');
-    });
-
     function zeichnen(blinken) {
       const f = faktor(st.erwachsene, st.kinder, stufe.anteil, D.basis);
       document.querySelectorAll('[data-z]').forEach((el) => {
@@ -308,7 +303,7 @@ const abschnitte = [
       if (!e.isIntersecting) return;
       links.forEach((a) => a.classList.toggle('aktiv', a.hash === '#' + e.target.id));
       const a = links.find((x) => x.hash === '#' + e.target.id);
-      a?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      if (a) { const ul = a.closest('ul'); ul.scrollTo({ left: a.parentElement.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' }); }
     }), { rootMargin: '-35% 0px -60% 0px' });
     document.querySelectorAll('article section[id]').forEach((s) => spy.observe(s));
 

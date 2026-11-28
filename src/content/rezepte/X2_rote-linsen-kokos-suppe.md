@@ -265,13 +265,13 @@ kcal_pro_portion: 732
 
 1. Zwiebel, Knoblauch, Ingwer und Curry anschwitzen.
 2. Linsen, Gemüse, Tomaten, Kokosmilch und Wasser 20 Min köcheln.
-3. Pürieren, Baby-Portion abnehmen, abschmecken.
+3. Pürieren, Kinderportion abnehmen, abschmecken.
 
 ## Zubereitung ausführlich
 
 1. {{zwiebel}}, {{knoblauch}} und {{ingwer}} fein hacken und in {{rapsoel}} 3 Min anschwitzen, {{currypulver}} 1 Min mitrösten.
 2. {{moehren}} und {{hokkaido}} würfeln. Mit abgespülten {{rote_linsen}}, {{tomaten_gehackt}}, {{kokosmilch}} und {{wasser}} aufkochen und 20 Min köcheln, bis alles weich ist.
-3. Mit dem Stabmixer pürieren. **Baby-Portion abnehmen.** Dann mit {{salz}} und Saft von {{limette}} abschmecken. Mit {{vollkornbrot}} servieren.
+3. Mit dem Stabmixer pürieren. **Kinderportion abnehmen.** Dann mit {{salz}} und Saft von {{limette}} abschmecken. Mit {{vollkornbrot}} servieren.
 
 ## Nährstoffe
 

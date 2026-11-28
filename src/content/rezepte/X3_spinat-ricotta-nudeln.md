@@ -236,14 +236,14 @@ kcal_pro_portion: 765
 
 1. Nudeln kochen.
 2. Spinat mit Knoblauch zusammenfallen lassen, mit Ricotta und Zitrone pürieren.
-3. Baby-Portion abnehmen, abschmecken, Nudeln unterheben.
+3. Kinderportion abnehmen, abschmecken, Nudeln unterheben.
 
 ## Zubereitung ausführlich
 
-1. {{vollkornnudeln}} nach Packungsangabe kochen, die Baby-Portion 2 Min länger. Optional {{weisse_bohnen}} (abgespült) die letzten 2 Min mitkochen.
+1. {{vollkornnudeln}} nach Packungsangabe kochen, die Kinderportion 2 Min länger. Optional {{weisse_bohnen}} (abgespült) die letzten 2 Min mitkochen.
 2. {{knoblauch}} fein hacken, in {{olivenoel}} kurz anschwitzen, {{babyspinat}} dazu und 2 Min zusammenfallen lassen.
 3. Spinat mit {{ricotta}}, Saft von {{zitrone}} und {{muskat}} im Mixbecher pürieren.
-4. **Baby-Portion abnehmen.** Dann {{hartkaese_veg}}, {{salz}} und {{pfeffer}} einrühren, mit den Nudeln mischen.
+4. **Kinderportion abnehmen.** Dann {{hartkaese_veg}}, {{salz}} und {{pfeffer}} einrühren, mit den Nudeln mischen.
 
 ## Nährstoffe
 

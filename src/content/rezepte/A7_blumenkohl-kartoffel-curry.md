@@ -318,15 +318,15 @@ kcal_pro_portion: 730
 1. Zwiebel, Knoblauch, Ingwer und Gewürze anschwitzen.
 2. Kartoffeln mit Kokosmilch und Wasser 10 Min köcheln.
 3. Blumenkohl und Kichererbsen dazu, 10–12 Min garen, Spinat unterheben.
-4. Baby-Portion abnehmen, dann abschmecken.
+4. Kinderportion abnehmen, dann abschmecken.
 
 ## Zubereitung ausführlich
 
 1. {{zwiebel}}, {{knoblauch}} und {{ingwer}} fein hacken und in {{rapsoel}} 3 Min anschwitzen. {{currypulver}}, {{kurkuma}} und {{kreuzkuemmel}} 1 Min mitrösten.
-2. {{kartoffeln_festkochend}} schälen und in 2-cm-Würfel schneiden, fürs Baby einige dicke Spalten. Mit {{kokosmilch}} und {{wasser}} aufkochen, zugedeckt 10 Min köcheln.
+2. {{kartoffeln_festkochend}} schälen und in 2-cm-Würfel schneiden, für die Kinderportion einige dicke Spalten. Mit {{kokosmilch}} und {{wasser}} aufkochen, zugedeckt 10 Min köcheln.
 3. {{blumenkohl}} in Röschen und abgespülte {{kichererbsen}} dazugeben, weitere 10–12 Min köcheln, bis alles weich ist.
 4. {{babyspinat}} unterrühren, er fällt in 1 Min zusammen.
-5. **Baby-Portion abnehmen.** Dann mit {{salz}}, Saft von {{limette}} und {{chiliflocken}} abschmecken.
+5. **Kinderportion abnehmen.** Dann mit {{salz}}, Saft von {{limette}} und {{chiliflocken}} abschmecken.
 
 ## Blumenkohl-Alternative (Dezember–April)
 

@@ -99,7 +99,7 @@ zutaten:
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
 saison:
   jan-feb:
-    text: 'Brokkoli-Alternative: Rosenkohl (Dampfgarer 10–12 Min, fürs Baby halbiert 14 Min) oder Feldsalat.'
+    text: 'Brokkoli-Alternative: Rosenkohl (Dampfgarer 10–12 Min, fürs für Kinder halbiert 14 Min) oder Feldsalat.'
     zutaten:
     - name: rosenkohl
       anzeige: Rosenkohl
@@ -242,16 +242,16 @@ kcal_pro_portion: 731
 1. Ofen auf 180 °C Ober-/Unterhitze (160 °C Umluft) vorheizen [q11].
 2. {{kartoffeln_festkochend}} schälen und auf 5 mm hobeln. {{milch}} und {{sahne}} mischen, mit {{pfeffer}} und {{muskat}} würzen, **nicht salzen**. Kartoffelscheiben darin wenden [q11].
 3. {{knoblauch}} halbieren, die Form damit ausreiben und mit etwas Butter (von insgesamt {{butter}}) ausstreichen.
-4. Kartoffeln dünn einschichten. **Jede Lage auf ¾ der Fläche mit {{salz}} bestreuen**, ein Viertel bleibt ungesalzen (Baby-Ecke, mit Zahnstocher markieren).
+4. Kartoffeln dünn einschichten. **Jede Lage auf ¾ der Fläche mit {{salz}} bestreuen**, ein Viertel bleibt ungesalzen (Kinder-Ecke, mit Zahnstocher markieren).
 5. Milch-Sahne darübergießen, sodass die Kartoffeln nicht ganz bedeckt sind. Restliche Butter als Flöckchen darauf.
 6. Ca. 50 Min backen, bis die Oberfläche goldbraun ist und ein Messer leicht durchgeht [q11].
-7. {{brokkoli}} in Röschen im Dampfgarer 100 °C garen: Erwachsene 3–4 Min, Baby-Röschen 7–8 Min [q14].
+7. {{brokkoli}} in Röschen im Dampfgarer 100 °C garen: Erwachsene 3–4 Min, Röschen für Kinder 7–8 Min [q14].
 
 **Abkürzung:** Kartoffelscheiben 8 Min im Dampfgarer vorgaren, dann bei 200 °C (180 °C Umluft) 20–25 Min überbacken [q14].
 
 ## Brokkoli-Alternative (Dezember–April)
 
-Brokkoli frisch nur Mai bis November [q1]. Dezember–März: Rosenkohl [q2] (Dampfgarer 10–12 Min, Baby halbiert 14 Min) oder Feldsalat. April: junger Spinat.
+Brokkoli frisch nur Mai bis November [q1]. Dezember–März: Rosenkohl [q2] (Dampfgarer 10–12 Min, für Kinder halbiert 14 Min) oder Feldsalat. April: junger Spinat.
 
 ## Nährstoffe
 
@@ -261,4 +261,4 @@ Milch und Sahne liefern Calcium, Brokkoli Vitamin C und Folat. Bewusst eiweißä
 
 - Gratin bleibt wie im Original (50 Min Ofen), weil nur die aktive Zeit zählt [q13].
 - Gemüse als Beilage, das Gratin bleibt pur [q13].
-- Salz-Ecke statt Salz in der Milch, damit das Baby mitessen kann [q13].
+- Salz-Ecke statt Salz in der Milch, für eine kindgerechte Variante [q13].

@@ -152,7 +152,7 @@ saison:
       ersetzt: brokkoli
     brokkoli_alternative: true
   mar-apr:
-    text: 'Lauch, Spinat, Bärlauch; Brokkoli-Alternative: Spinat und Lauch (Lauch ab Schritt 3, Spinat zum Schluss 2 Min). Fürs Baby Möhrensticks obenauf mitdämpfen.'
+    text: 'Lauch, Spinat, Bärlauch; Brokkoli-Alternative: Spinat und Lauch (Lauch ab Schritt 3, Spinat zum Schluss 2 Min). Für die Kinderportion Möhrensticks obenauf mitdämpfen.'
     zutaten:
     - name: lauch
       anzeige: Stange Lauch
@@ -335,16 +335,16 @@ kcal_pro_portion: 706
 
 1. Hirse heiß waschen, mit Zwiebel anschwitzen und mit Wasser 10 Min köcheln.
 2. Brokkoli dazu, weitere 10 Min garen.
-3. Baby-Portion abnehmen, dann Brühpulver, Käse, Butter und Zitrone einrühren.
+3. Kinderportion abnehmen, dann Brühpulver, Käse, Butter und Zitrone einrühren.
 
 ## Zubereitung ausführlich
 
 1. {{hirse}} im Sieb heiß abspülen, bis das Wasser klar ist; das entfernt Bitterstoffe [q4].
 2. {{zwiebel}} und {{knoblauch}} fein würfeln, in {{rapsoel}} 3 Min glasig anschwitzen. Hirse 1 Min mitrösten.
 3. Mit {{wasser}} (heiß) aufgießen, aufkochen und bei kleiner Hitze zugedeckt 10 Min köcheln.
-4. {{brokkoli}} in Röschen teilen, Strunk schälen und würfeln. Für das Baby 4–5 Röschen mit Stiel groß lassen. Optional {{moehren}} würfeln.
-5. Strunk, Röschen und Möhre auf die Hirse geben, die großen Baby-Röschen obenauf (sie garen im Dampf). Zugedeckt weitere 10 Min garen, bis die Hirse weich und cremig ist; einmal umrühren, bei Bedarf Wasser nachgießen.
-6. **Baby-Portion abnehmen.** Dann {{gemuesebruehpulver}}, {{hartkaese_veg}}, {{butter}}, Saft von {{zitrone}} und {{pfeffer}} einrühren, 2 Min ruhen lassen.
+4. {{brokkoli}} in Röschen teilen, Strunk schälen und würfeln. Für die Kinderportion 4–5 Röschen mit Stiel groß lassen. Optional {{moehren}} würfeln.
+5. Strunk, Röschen und Möhre auf die Hirse geben, die großen Röschen für die Kinderportion obenauf (sie garen im Dampf). Zugedeckt weitere 10 Min garen, bis die Hirse weich und cremig ist; einmal umrühren, bei Bedarf Wasser nachgießen.
+6. **Kinderportion abnehmen.** Dann {{gemuesebruehpulver}}, {{hartkaese_veg}}, {{butter}}, Saft von {{zitrone}} und {{pfeffer}} einrühren, 2 Min ruhen lassen.
 
 ## Brokkoli-Alternative (Dezember–April)
 

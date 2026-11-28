@@ -161,7 +161,7 @@ zutaten:
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
 saison:
   jan-feb:
-    text: 'Möhrenwürfel mitkochen; Brokkoli-Alternative: Grünkohl oder Wirsing in Streifen, die letzten 8 Min im Dal mitkochen. Fürs Baby Möhrensticks im Dampfgarer.'
+    text: 'Möhrenwürfel mitkochen; Brokkoli-Alternative: Grünkohl oder Wirsing in Streifen, die letzten 8 Min im Dal mitkochen. Für die Kinderportion Möhrensticks im Dampfgarer.'
     zutaten:
     - name: moehren
       anzeige: Möhre
@@ -333,7 +333,7 @@ kcal_pro_portion: 716
 1. Reis im Dampfgarer starten.
 2. Zwiebel, Knoblauch, Ingwer und Gewürze anschwitzen.
 3. Linsen, Tomaten, Kokosmilch und Wasser 15–18 Min köcheln.
-4. Brokkoli die letzten 7–8 Min mitdämpfen, Baby-Portion abnehmen, abschmecken.
+4. Brokkoli die letzten 7–8 Min mitdämpfen, Kinderportion abnehmen, abschmecken.
 
 ## Zubereitung ausführlich
 
@@ -341,7 +341,7 @@ kcal_pro_portion: 716
 2. {{zwiebel}}, {{knoblauch}} und {{ingwer}} fein hacken, in {{rapsoel}} 3 Min anschwitzen. {{kreuzkuemmel}}, {{kurkuma}} und {{garam_masala}} 1 Min mitrösten.
 3. {{rote_linsen}} abspülen, mit {{tomaten_gehackt}}, {{kokosmilch}} und dem restlichen Wasser aufkochen, offen 15–18 Min köcheln, öfter rühren, bis das Dal sämig ist.
 4. {{brokkoli}} in Röschen in den gelochten Behälter legen und in den letzten 7–8 Min mit dem Reis dämpfen [q14].
-5. **Baby-Portion abnehmen.** Dann mit {{salz}} und Saft von {{limette}} abschmecken, mit {{koriandergruen}} bestreuen.
+5. **Kinderportion abnehmen.** Dann mit {{salz}} und Saft von {{limette}} abschmecken, mit {{koriandergruen}} bestreuen.
 
 ## Brokkoli-Alternative (Dezember–April)
 

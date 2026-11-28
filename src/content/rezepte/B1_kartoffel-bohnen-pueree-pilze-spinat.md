@@ -278,14 +278,14 @@ kcal_pro_portion: 682
 1. Kartoffeln dämpfen, Bohnen die letzten 5 Min dazu.
 2. Pilze braun braten, Zwiebel, Knoblauch und Spinat dazu.
 3. Kartoffeln und Bohnen mit Milch und Butter stampfen.
-4. Baby-Portionen abnehmen, dann salzen.
+4. Kinderportionen abnehmen, dann salzen.
 
 ## Zubereitung ausführlich
 
 1. {{kartoffeln_mehlig}} schälen und vierteln. Dampfgarer 100 °C, 18–20 Min [q14]. Abgespülte {{weisse_bohnen}} in den letzten 5 Min mit in den Behälter geben.
 2. {{champignons}} in Scheiben schneiden, {{zwiebel}} und {{knoblauch}} fein würfeln.
-3. {{rapsoel}} in der Pfanne stark erhitzen, Pilze 6–8 Min braun braten (wenig rühren). Zwiebel und Knoblauch 2 Min mitbraten. {{babyspinat}} 1–2 Min zusammenfallen lassen. **Baby-Portion abnehmen**, dann mit etwas Salz (von insgesamt {{salz}}) und {{pfeffer}} würzen.
-4. Kartoffeln und Bohnen mit warmer {{milch}}, {{butter}} und {{muskat}} stampfen. **Baby-Portion abnehmen**, dann restliches Salz unterrühren. Mit gehackter {{petersilie}} servieren.
+3. {{rapsoel}} in der Pfanne stark erhitzen, Pilze 6–8 Min braun braten (wenig rühren). Zwiebel und Knoblauch 2 Min mitbraten. {{babyspinat}} 1–2 Min zusammenfallen lassen. **Kinderportion abnehmen**, dann mit etwas Salz (von insgesamt {{salz}}) und {{pfeffer}} würzen.
+4. Kartoffeln und Bohnen mit warmer {{milch}}, {{butter}} und {{muskat}} stampfen. **Kinderportion abnehmen**, dann restliches Salz unterrühren. Mit gehackter {{petersilie}} servieren.
 
 ## Nährstoffe
 

@@ -314,16 +314,16 @@ kcal_pro_portion: 742
 1. Nudeln kochen.
 2. Sonnenblumenkerne im Wok rösten, Zwiebel und Gemüse dazu.
 3. Mit Wasser ablöschen, 8 Min köcheln, ganz oder halb pürieren.
-4. Baby-Portion abnehmen, abschmecken, Nudeln unterheben.
+4. Kinderportion abnehmen, abschmecken, Nudeln unterheben.
 
 ## Zubereitung ausführlich
 
-1. {{vollkornnudeln}} nach Packungsangabe kochen, die Baby-Portion 2 Min länger.
+1. {{vollkornnudeln}} nach Packungsangabe kochen, die Kinderportion 2 Min länger.
 2. {{sonnenblumenkerne}} im Wok ohne Öl bei mittlerer Hitze 3 Min goldbraun rösten.
 3. {{rapsoel}} dazu, {{zwiebel}} und {{knoblauch}} 2 Min mitbraten, dann {{moehren}} (dünne Scheiben) und {{lauch}} (Ringe) 4 Min. {{tomatenmark}} kurz mitrösten.
 4. Mit {{wasser}} ablöschen, zugedeckt 8 Min köcheln, bis das Gemüse weich ist.
 5. Die Hälfte (oder alles) in den Mixbecher geben, mit optional {{frischkaese}} pürieren und zurückgeben.
-6. **Baby-Portion abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, {{muskat}} und Saft von {{zitrone}} einrühren, Nudeln unterheben, mit {{petersilie}} bestreuen.
+6. **Kinderportion abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, {{muskat}} und Saft von {{zitrone}} einrühren, Nudeln unterheben, mit {{petersilie}} bestreuen.
 
 ## Nährstoffe
 
@@ -331,4 +331,4 @@ Sonnenblumenkerne liefern Eisen, Zink, Vitamin E und Eiweiß; mit Gemüse und Vo
 
 ## Entscheidungen
 
-- Die Soße wird cremig püriert, damit sie sich klar von der Linsenbolognese (Di, Woche A) unterscheidet und fürs Baby ohne ganze Kerne funktioniert [q13].
+- Die Soße wird cremig püriert, damit sie sich klar von der Linsenbolognese (Di, Woche A) unterscheidet und auch kindgerecht ohne ganze Kerne funktioniert [q13].

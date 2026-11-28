@@ -11,7 +11,7 @@ geraete:
 - Topf
 - Auflaufform
 - Salatschüssel
-- Dampfgarer (Baby-Möhre)
+- Dampfgarer (Kinder-Möhre)
 zutaten:
 - name: buchweizen
   anzeige: Buchweizen
@@ -117,7 +117,7 @@ zutaten:
   laden: lidl
   kcal_pro_100g: 36
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
-  notiz: Baby-Sticks
+  notiz: Kinder-Sticks
 saison:
   jan-feb:
     text: 'Sauerkraut; Salat: Feldsalat und Chicorée.'
@@ -305,7 +305,7 @@ kcal_pro_portion: 731
 ## Zubereitung kurz
 
 1. Buchweizen mit Wasser und Gewürzen ziehen lassen, bis das Wasser weg ist.
-2. Baby-Portion abnehmen, dann Brühe einrühren.
+2. Kinderportion abnehmen, dann Brühe einrühren.
 3. Sauerkraut, Butter, Buchweizen und Käse in die Form schichten.
 4. 25–30 Min bei 200 °C backen, dazu Salat.
 
@@ -314,7 +314,7 @@ kcal_pro_portion: 731
 1. {{buchweizen}} im Sieb abspülen und mit {{wasser}}, gehacktem {{knoblauch}}, {{muskatbluete}} und {{koriander_gemahlen}} aufkochen [q11].
 2. Bei kleinster Hitze zugedeckt 15–20 Min ziehen lassen, bis kein Wasser mehr da ist. Das Verhältnis 1:3 ist bewusst wie im Original; üblich wären 1:2 und etwa 25 Min [q3] [q11].
 3. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
-4. **Baby-Portion abnehmen**, dann {{gemuesebruehpulver}} unter den Rest rühren.
+4. **Kinderportion abnehmen**, dann {{gemuesebruehpulver}} unter den Rest rühren.
 5. Form mit etwas Butter (von insgesamt {{butter}}) fetten. 1. Lage {{sauerkraut}} (abgetropft), darauf Butterflöckchen. 2. Lage Buchweizen. Obenauf {{kaese_gerieben}} und restliche Butterflöckchen [q11].
 6. 25–30 Min backen, bis die Oberfläche braun ist. Inzwischen {{gruener_salat}} anmachen und {{moehren}} als Sticks im Dampfgarer 10–12 Min weich garen [q14].
 

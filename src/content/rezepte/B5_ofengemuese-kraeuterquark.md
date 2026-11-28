@@ -356,14 +356,14 @@ kcal_pro_portion: 738
 
 1. Gemüse in Sticks aufs Blech, nur eine Hälfte salzen.
 2. 35–40 Min backen, Kürbiskerne die letzten 5 Min dazu.
-3. Quark glatt rühren, Baby-Portion abnehmen, Kräuter, Zitrone und Leinöl untermischen.
+3. Quark glatt rühren, Kinderportion abnehmen, Kräuter, Zitrone und Leinöl untermischen.
 
 ## Zubereitung ausführlich
 
 1. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
 2. {{kartoffeln_festkochend}}, {{moehren}}, {{pastinake}} und {{hokkaido}} in fingerdicke Sticks oder Spalten, {{rosenkohl}} halbieren, {{rote_zwiebel}} in Spalten. Auf dem Blech mit {{rapsoel}}, {{paprikapulver}} und {{thymian}} vermengen. **Nur eine Hälfte mit etwas Salz (von insgesamt {{salz}}) würzen**, dazu {{pfeffer}}.
 3. 35–40 Min backen, nach 20 Min wenden. {{kuerbiskerne}} in den letzten 5 Min aufs Blech streuen.
-4. {{speisequark}} mit {{mineralwasser}} glatt rühren. **Baby-Portion abnehmen.** Dann {{kraeuter_frisch}} (gehackt), {{knoblauch}}, Saft von {{zitrone}}, {{leinoel}} und restliches Salz unterrühren.
+4. {{speisequark}} mit {{mineralwasser}} glatt rühren. **Kinderportion abnehmen.** Dann {{kraeuter_frisch}} (gehackt), {{knoblauch}}, Saft von {{zitrone}}, {{leinoel}} und restliches Salz unterrühren.
 
 ## Tipp
 

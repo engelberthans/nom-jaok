@@ -11,7 +11,7 @@ status: Ersatzgericht, noch nicht getestet; aktive Zeit am oberen Limit
 geraete:
 - Topf (Soße)
 - Auflaufform (ca. 20 × 20 cm)
-- ofenfestes Schälchen (Baby)
+- ofenfestes Schälchen (Kinderportion)
 - Zerkleinerer
 zutaten:
 - name: zwiebel
@@ -257,12 +257,12 @@ saison:
       ersetzt: zucchini
 baby:
 - alter_monate: 6–8
-  was_abzweigen: kleine Lasagne aus dem Baby-Schälchen
+  was_abzweigen: kleine Lasagne aus dem Kinder-Schälchen
   wann: Soße und Ricotta-Creme VOR dem Salzen; ein ofenfestes Schälchen ungesalzen schichten, ohne Käse obenauf
   konsistenz_form: Platten sehr weich gebacken, in Streifen; Gemüse zerdrückt
   weglassen: Salz, Käse obenauf; Spinat für ihn nicht aufwärmen
 - alter_monate: 9–12
-  was_abzweigen: Lasagne aus dem Baby-Schälchen
+  was_abzweigen: Lasagne aus dem Kinder-Schälchen
   wann: vor dem Salzen
   konsistenz_form: Stücke
   weglassen: Salz
@@ -295,7 +295,7 @@ kcal_pro_portion: 750
 
 1. Gemüse im Zerkleinerer hacken, anschwitzen, mit Tomaten 10 Min köcheln.
 2. Ricotta mit Milch und Spinat verrühren.
-3. Baby-Schälchen und große Form schichten, salzen erst nach dem Abzweigen.
+3. Kinder-Schälchen und große Form schichten, salzen erst nach dem Abzweigen.
 4. 35–40 Min bei 180 °C backen.
 
 ## Zubereitung ausführlich
@@ -303,9 +303,9 @@ kcal_pro_portion: 750
 1. {{zwiebel}}, {{knoblauch}}, {{moehren}} und {{zucchini}} im Zerkleinerer fein hacken. In {{rapsoel}} 5 Min anschwitzen, {{tomaten_gehackt}}, {{tomaten_passiert}} und {{oregano}} dazu, 10 Min köcheln.
 2. {{ricotta}} mit {{milch}}, {{muskat}} und dem gehackten {{babyspinat}} verrühren.
 3. Ofen auf 180 °C Ober-/Unterhitze (160 °C Umluft) vorheizen.
-4. **Baby-Portion abnehmen:** ein ofenfestes Schälchen mit zerbrochenen {{lasagneplatten}}, ungesalzener Soße und Ricotta-Creme schichten.
+4. **Kinderportion abnehmen:** ein ofenfestes Schälchen mit zerbrochenen {{lasagneplatten}}, ungesalzener Soße und Ricotta-Creme schichten.
 5. Restliche Soße und Creme mit {{salz}} und {{pfeffer}} würzen. In der Form schichten: Soße, Platten, Creme, Platten … zuletzt Soße und {{kaese_gerieben}}.
-6. 35–40 Min backen (Baby-Schälchen 25–30 Min), bis die Platten weich sind; 5 Min ruhen lassen.
+6. 35–40 Min backen (Kinder-Schälchen 25–30 Min), bis die Platten weich sind; 5 Min ruhen lassen.
 
 ## Nährstoffe
 

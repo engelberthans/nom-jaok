@@ -285,7 +285,7 @@ kcal_pro_portion: 759
 1. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
 2. {{suesskartoffel}} in fingerdicke Spalten, {{rote_zwiebel}} und {{paprika}} in Streifen schneiden. Mit {{rapsoel}}, {{kreuzkuemmel}} und {{paprikapulver}} aufs Blech. **Nur eine Hälfte mit etwas Salz (von insgesamt {{salz}}) würzen.**
 3. 20 Min backen, dann abgespülte {{schwarze_bohnen}} und abgetropften {{mais}} auf die gesalzene Hälfte geben und weitere 10–15 Min backen.
-4. {{avocado}} in Streifen schneiden, mit etwas Saft von {{limette}} beträufeln. {{joghurt}} mit Limettensaft verrühren, **Baby-Portion abnehmen**, Rest salzen. Mit {{koriandergruen}} bestreuen.
+4. {{avocado}} in Streifen schneiden, mit etwas Saft von {{limette}} beträufeln. {{joghurt}} mit Limettensaft verrühren, **Kinderportion abnehmen**, Rest salzen. Mit {{koriandergruen}} bestreuen.
 
 ## Nährstoffe
 

@@ -349,15 +349,15 @@ kcal_pro_portion: 730
 
 1. Kartoffeln im Dampfgarer garen, optional Eier mitgaren.
 2. Gemüse würfeln, Petersilie hacken.
-3. Quark glatt rühren, Baby-Portion abnehmen, dann Gemüse, Kräuter, Salz und Pfeffer unterrühren.
+3. Quark glatt rühren, Kinderportion abnehmen, dann Gemüse, Kräuter, Salz und Pfeffer unterrühren.
 4. Mit Leinöl beträufelt servieren.
 
 ## Zubereitung ausführlich
 
 1. {{kartoffeln_festkochend}} waschen und in den gelochten Behälter legen. Dampfgarer 100 °C, 26–30 Min, kleine Kartoffeln 22–25 Min [q14].
-2. Optional {{eier}} nach 15–18 Min dazulegen, dann garen sie noch 10–12 Min mit und sind hart [q14]. Für das Baby 2–3 Paprikastreifen in den letzten 8 Min mitdämpfen.
+2. Optional {{eier}} nach 15–18 Min dazulegen, dann garen sie noch 10–12 Min mit und sind hart [q14]. Für die Kinderportion 2–3 Paprikastreifen in den letzten 8 Min mitdämpfen.
 3. Inzwischen {{paprika_rot}} (Rest), {{salatgurke}} und {{essiggurken}} klein würfeln, {{petersilie}} hacken, optional {{fruehlingszwiebel}} in feine Ringe schneiden.
-4. {{speisequark}} mit {{mineralwasser}} glatt rühren. **Baby-Portion abnehmen.** Dann Gemüse und Kräuter untermischen und mit {{salz}} und {{pfeffer}} abschmecken.
+4. {{speisequark}} mit {{mineralwasser}} glatt rühren. **Kinderportion abnehmen.** Dann Gemüse und Kräuter untermischen und mit {{salz}} und {{pfeffer}} abschmecken.
 5. Kartoffeln aufschneiden, Quark dazu, {{leinoel}} darüberträufeln.
 
 ## Nährstoffe

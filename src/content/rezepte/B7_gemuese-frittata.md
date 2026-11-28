@@ -11,7 +11,7 @@ geraete:
 - Auflaufform (ca. 20 × 30 cm) mit Backpapier
 - Schüssel
 - Dampfgarer (gelochter Behälter)
-- Muffinform (Baby)
+- Muffinform (Kinderportion)
 zutaten:
 - name: eier
   anzeige: Ei (M)
@@ -187,7 +187,7 @@ saison:
       kcal_pro_100g: 20
       kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
   jul-aug:
-    text: Brokkoli, Zucchini, Tomaten (fürs Baby gehäutet).
+    text: Brokkoli, Zucchini, Tomaten (für die Kinderportion gehäutet).
     zutaten:
     - name: zucchini
       anzeige: Zucchini
@@ -301,7 +301,7 @@ kcal_pro_portion: 720
 ## Zubereitung kurz
 
 1. Brokkoli und Lauch 5 Min vordämpfen.
-2. Eier mit Milch und Gewürzen verquirlen, Baby-Muffins füllen.
+2. Eier mit Milch und Gewürzen verquirlen, Kinder-Muffins füllen.
 3. Rest salzen, Käse unterrühren, über das Gemüse in die Form gießen.
 4. 20–25 Min backen, bis die Mitte gestockt ist; mit Brot und Salat servieren.
 
@@ -310,9 +310,9 @@ kcal_pro_portion: 720
 1. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen, Form mit Backpapier auslegen [q5].
 2. {{brokkoli}} in kleine Röschen, {{lauch}} in Ringe schneiden, im Dampfgarer 100 °C 5 Min vorgaren [q14].
 3. {{eier}} mit {{milch}}, {{pfeffer}}, {{muskat}} und {{schnittlauch}} verquirlen, noch ohne Salz.
-4. **Baby-Portion abnehmen:** 2–3 Muffinmulden mit etwas Gemüse füllen, mit Eimasse aufgießen.
+4. **Kinderportion abnehmen:** 2–3 Muffinmulden mit etwas Gemüse füllen, mit Eimasse aufgießen.
 5. Restliche Eimasse mit {{salz}} würzen, {{kaese_gerieben}} einrühren. Gemüse in der Form verteilen, Eimasse darübergießen.
-6. 20–25 Min backen, bis die Mitte komplett gestockt ist (beim Einstechen tritt nichts Flüssiges aus) [q5]. Baby-Muffins 15–18 Min mitbacken.
+6. 20–25 Min backen, bis die Mitte komplett gestockt ist (beim Einstechen tritt nichts Flüssiges aus) [q5]. Kinder-Muffins 15–18 Min mitbacken.
 7. 5 Min ruhen lassen, schneiden, mit {{vollkornbrot}} und {{gruener_salat}} servieren.
 
 ## Brokkoli-Alternative (Dezember–April)
@@ -326,4 +326,4 @@ Eier liefern Eiweiß, B12, Eisen und Cholin; Brokkoli bringt Vitamin C und Calci
 ## Entscheidungen
 
 - Frittata mit Brot statt Kartoffeln, weil Woche B sonst zu viele Kartoffeltage hätte [q13].
-- 20–25 Min statt der 20 Min der Referenz, weil die Ei-Masse mit 8 Eiern dicker ist und fürs Baby ganz durchgegart sein muss [q5] [q12].
+- 20–25 Min statt der 20 Min der Referenz, weil die Ei-Masse mit 8 Eiern dicker ist und für die Kinderportion ganz durchgegart sein muss [q5] [q12].

@@ -247,7 +247,7 @@ saison:
       kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
       ersetzt: pastinake
   jul-aug:
-    text: Zucchini, Paprika, Aubergine, Cherrytomaten (fürs Baby vierteln).
+    text: Zucchini, Paprika, Aubergine, Cherrytomaten (für die Kinderportion vierteln).
     zutaten:
     - name: zucchini
       anzeige: Zucchini
@@ -361,7 +361,7 @@ kcal_pro_portion: 710
 
 1. Gemüse in Sticks schneiden, mit Öl und Gewürzen aufs Blech, nur eine Hälfte salzen.
 2. 20 Min backen, Feta dazulegen, weitere 20 Min backen.
-3. Bohnenmus im Mixbecher pürieren, Baby-Portion abnehmen, salzen.
+3. Bohnenmus im Mixbecher pürieren, Kinderportion abnehmen, salzen.
 
 ## Zubereitung ausführlich
 
@@ -369,7 +369,7 @@ kcal_pro_portion: 710
 2. {{hokkaido}}, {{rote_bete}}, {{pastinake}} und {{kartoffeln_festkochend}} in fingerdicke Sticks oder Spalten schneiden (Rote Bete etwas dünner), {{rote_zwiebel}} in Spalten. Auf dem Blech mit gut der Hälfte vom Olivenöl (von insgesamt {{olivenoel}}), {{thymian}} und {{paprikapulver}} vermengen. **Nur eine Blechhälfte mit {{salz}} würzen.**
 3. 20 Min backen. {{feta}} in die Mitte legen, mit etwas Öl und {{pfeffer}} beträufeln und weitere 20 Min backen, bis das Gemüse weich ist.
 4. {{weisse_bohnen}} und {{kichererbsen}} im Sieb gründlich abspülen (senkt den Salzgehalt). Mit dem restlichen Olivenöl, Saft von {{zitrone}}, {{knoblauch}}, {{kreuzkuemmel}} und {{wasser}} im Mixbecher glatt pürieren.
-5. **Baby-Portion abnehmen**, den Rest salzen.
+5. **Kinderportion abnehmen**, den Rest salzen.
 
 ## Nährstoffe
 

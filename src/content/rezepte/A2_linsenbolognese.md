@@ -322,15 +322,15 @@ kcal_pro_portion: 727
 1. Gemüse fein würfeln (Zerkleinerer) und anschwitzen, Tomatenmark mitrösten.
 2. Linsen, Tomaten und Wasser dazu, 15 Min köcheln.
 3. Parallel Nudeln kochen.
-4. Baby-Portion abnehmen, dann abschmecken.
+4. Kinderportion abnehmen, dann abschmecken.
 
 ## Zubereitung ausführlich
 
 1. {{zwiebel}}, {{knoblauch}}, {{moehren}} und optional {{staudensellerie}} fein würfeln, am schnellsten im Zerkleinerer mit 3–4 kurzen Impulsen.
 2. {{rapsoel}} im Topf erhitzen, Gemüse 5 Min bei mittlerer Hitze anschwitzen. {{tomatenmark}} 1 Min mitrösten.
 3. {{rote_linsen}} kurz abspülen, mit {{tomaten_gehackt}}, {{wasser}} und {{oregano}} dazugeben und aufkochen. Offen bei kleiner bis mittlerer Hitze 15 Min köcheln, ab und zu rühren, bis die Linsen zerfallen. Bei Bedarf Wasser nachgießen.
-4. Parallel {{vollkornnudeln}} nach Packungsangabe kochen, die Baby-Portion 2 Min länger.
-5. **Baby-Portion abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, optional {{balsamico}} und fein gemahlene {{walnuesse}} einrühren.
+4. Parallel {{vollkornnudeln}} nach Packungsangabe kochen, die Kinderportion 2 Min länger.
+5. **Kinderportion abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, optional {{balsamico}} und fein gemahlene {{walnuesse}} einrühren.
 
 ## Nährstoffe
 
@@ -338,7 +338,7 @@ Rote Linsen liefern Eisen, Eiweiß und Zink; die Tomate bringt Vitamin C für di
 
 ## Tipp
 
-Reste halten 2–3 Tage im Kühlschrank und lassen sich einfrieren. Für das Baby gut durcherhitzen.
+Reste halten 2–3 Tage im Kühlschrank und lassen sich einfrieren. Für die Kinderportion gut durcherhitzen.
 
 ## Entscheidungen
 

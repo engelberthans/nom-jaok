@@ -343,15 +343,15 @@ kcal_pro_portion: 770
 
 1. Nudelwasser aufsetzen, Pilze mit Knoblauch und Ingwer anbraten.
 2. Brühe und Sojamilch angießen, Erdnussmus, Tahini, Miso, Sojasoße und Essig einrühren, heiß halten.
-3. Nudeln kochen, Gemüse die letzten 2 Min mitgaren; Baby-Portion abnehmen.
+3. Nudeln kochen, Gemüse die letzten 2 Min mitgaren; Kinderportion abnehmen.
 4. In Schalen anrichten, Brühe darüber, toppen.
 
 ## Zubereitung ausführlich
 
 1. Großen Topf Wasser für die Nudeln aufsetzen [q16].
-2. {{champignons}} in {{rapsoel}} im zweiten Topf ca. 5 Min kräftig anbraten. {{knoblauch}} und {{ingwer}} kurz mitbraten. {{doubanjiang}} erst nach dem Abzweigen der Baby-Portion in die Brühe geben oder ganz weglassen und am Tisch nachschärfen [q16].
+2. {{champignons}} in {{rapsoel}} im zweiten Topf ca. 5 Min kräftig anbraten. {{knoblauch}} und {{ingwer}} kurz mitbraten. {{doubanjiang}} erst nach dem Abzweigen der Kinderportion in die Brühe geben oder ganz weglassen und am Tisch nachschärfen [q16].
 3. {{gemuesebruehe}} und {{sojamilch}} angießen. {{erdnussmus}}, {{tahini}}, {{miso_hell}}, {{sojasosse}} und {{reisessig}} mit einer Kelle Brühe glattrühren und einrühren. Heiß halten, nicht sprudelnd kochen [q16].
-4. {{ramen_nudeln}} nach Packung kochen, in den letzten 2 Min {{pak_choi}}, {{edamame}} und {{sojasprossen}} mitgaren, ebenso ein paar Karottenstreifen fürs Baby. Abgießen. **Baby-Portion abnehmen** [q16].
+4. {{ramen_nudeln}} nach Packung kochen, in den letzten 2 Min {{pak_choi}}, {{edamame}} und {{sojasprossen}} mitgaren, ebenso ein paar Karottenstreifen für die Kinderportion. Abgießen. **Kinderportion abnehmen** [q16].
 5. {{babyspinat}} und {{moehren}} in die Schalen geben, Nudeln und Gemüse darauf, Brühe darübergießen. Mit {{fruehlingszwiebel}} (Ringe), {{erdnuesse}} und {{chili_crisp}} toppen [q16].
 
 ## Tipp

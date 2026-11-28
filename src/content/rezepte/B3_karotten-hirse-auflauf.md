@@ -10,7 +10,7 @@ zeit_gesamt_min: 50
 geraete:
 - Topf
 - Auflaufform (ca. 20 × 30 cm)
-- Muffinform oder ofenfestes Schälchen (Baby)
+- Muffinform oder ofenfestes Schälchen (Kinderportion)
 zutaten:
 - name: hirse
   anzeige: Hirse
@@ -292,7 +292,7 @@ kcal_pro_portion: 738
 
 1. Hirse waschen, 5 Min kochen, 10 Min quellen lassen.
 2. Möhren raspeln, mit Zwiebel, Eiern, Quark und Gewürzen unter die Hirse mischen.
-3. Baby-Muffins füllen, Rest salzen, in die Form, Käse drauf.
+3. Kinder-Muffins füllen, Rest salzen, in die Form, Käse drauf.
 4. 25–30 Min bei 200 °C backen.
 
 ## Zubereitung ausführlich
@@ -300,9 +300,9 @@ kcal_pro_portion: 738
 1. {{hirse}} heiß abspülen [q4]. Mit {{wasser}} aufkochen, 5 Min köcheln, dann zugedeckt bei ausgeschalteter Platte 10 Min quellen lassen.
 2. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen, Form mit {{butter}} fetten.
 3. {{moehren}} grob raspeln oder im Zerkleinerer fein hacken, {{zwiebel}} fein würfeln. Roh zur Hirse geben, {{eier}}, {{speisequark_20}}, {{kreuzkuemmel}}, {{muskat}} und {{pfeffer}} gut untermischen.
-4. **Baby-Portion abnehmen:** 2–3 Muffinmulden oder ein Schälchen füllen.
+4. **Kinderportion abnehmen:** 2–3 Muffinmulden oder ein Schälchen füllen.
 5. Den Rest mit {{salz}} und gehackter {{petersilie}} würzen, in die Form streichen, mit {{kaese_gerieben}} bestreuen.
-6. Auflauf 25–30 Min goldbraun backen, Baby-Muffins 18–20 Min mitbacken, bis sie durch und fest sind [q4].
+6. Auflauf 25–30 Min goldbraun backen, Kinder-Muffins 18–20 Min mitbacken, bis sie durch und fest sind [q4].
 
 ## Nährstoffe
 
@@ -310,9 +310,9 @@ Hirse liefert Eisen und Magnesium, Ei und Quark Eiweiß und B12, Möhren Beta-Ca
 
 ## Tipp
 
-Reste schmecken kalt am nächsten Tag; Baby-Muffins lassen sich einfrieren.
+Reste schmecken kalt am nächsten Tag; Kinder-Muffins lassen sich einfrieren.
 
 ## Entscheidungen
 
-- Baby-Förmchen-Trick: Die ungesalzene Masse kommt vor dem Salzen in Muffinmulden – so entsteht ohne Extra-Kochgeschirr fertiges Fingerfood [q13].
+- Förmchen-Trick: Die ungesalzene Masse kommt vor dem Salzen in Muffinmulden – so entsteht ohne Extra-Kochgeschirr fertiges Fingerfood [q13].
 - Die Hirse kommt roh mit den Möhren in denselben Topf; das spart eine Pfanne [q13].

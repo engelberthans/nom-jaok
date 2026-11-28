@@ -97,7 +97,7 @@ zutaten:
   laden: lidl
   kcal_pro_100g: 36
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
-  notiz: davon 1 als Baby-Sticks
+  notiz: davon 1 als Kinder-Sticks
 - name: paprika
   anzeige: Paprika
   anzeige_plural: Paprika
@@ -343,17 +343,17 @@ kcal_pro_portion: 731
 
 ## Zubereitung kurz
 
-1. Reis und Baby-Gemüse im Dampfgarer starten.
-2. Tofu im Wok goldbraun braten, Baby-Sticks herausnehmen.
+1. Reis und Gemüse für die Kinderportion im Dampfgarer starten.
+2. Tofu im Wok goldbraun braten, Kinder-Sticks herausnehmen.
 3. Mit Sojasoße ablöschen, Gemüse pfannenrühren.
 4. Tomaten dazu und sämig köcheln.
 
 ## Zubereitung ausführlich
 
 1. {{basmatireis}} mit {{wasser}} in den ungelochten Behälter geben. Dampfgarer 100 °C: Basmati 15 Min, Naturreis 26–29 Min (dann zuerst starten) [q14]. Eine der {{moehren}} als Sticks in den gelochten Behälter legen und 10 Min mitgaren.
-2. {{tofu}} trocken tupfen, 4–5 fingerdicke Sticks fürs Baby schneiden, den Rest würfeln.
+2. {{tofu}} trocken tupfen, 4–5 fingerdicke Sticks für die Kinderportion schneiden, den Rest würfeln.
 3. Optional {{aubergine}} würfeln, in etwas Öl (von insgesamt {{rapsoel}}) 8 Min braun braten und herausnehmen.
-4. Restliches Öl im Wok stark erhitzen, Tofu 6–8 Min rundum goldbraun braten. **Baby-Sticks herausnehmen.**
+4. Restliches Öl im Wok stark erhitzen, Tofu 6–8 Min rundum goldbraun braten. **Kinder-Sticks herausnehmen.**
 5. Mit gut der Hälfte der Sojasoße (von insgesamt {{sojasosse}}) ablöschen. {{zwiebel}}, {{knoblauch}}, optional {{ingwer}} dazu, dann {{weisskohl}} in Streifen, restliche Möhren in dünnen Scheiben und {{paprika}} 4–5 Min pfannenrühren.
 6. {{tomatenmark}}, {{tomaten_stueckig}} und die Aubergine dazugeben und 8–10 Min sämig köcheln. Mit restlicher Sojasoße und {{pfeffer}} abschmecken, optional mit {{fruehlingszwiebel}} bestreuen.
 
@@ -363,5 +363,5 @@ Tofu liefert Eiweiß, Eisen und Calcium (besonders Tofu mit Calciumsulfat). Kohl
 
 ## Entscheidungen
 
-- Das Baby-Gemüse gart im Dampfgarer, weil im Wok alles schon Sojasoße abbekommt [q13].
+- Das Gemüse für die Kinderportion gart im Dampfgarer, weil im Wok alles schon Sojasoße abbekommt [q13].
 - Mit Aubergine dauert die aktive Zeit etwa 35 Min; das ist als Ausnahme akzeptiert [q13].

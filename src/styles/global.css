@@ -135,7 +135,7 @@ h1 {
 /* Untermenü */
 .unternav {
   position: sticky; top: var(--kopf); z-index: 20; margin: 0 calc(var(--rand) * -1);
-  background: color-mix(in oklab, var(--papier) 80%, transparent);
+  background: color-mix(in oklab, var(--papier) 94%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   transition: top .45s var(--weich); border-bottom: 1px solid var(--linie);
 }
@@ -247,10 +247,18 @@ html.js .rv.da { opacity: 1; transform: none; }
 .recht p, .recht li { font-size: 15.5px; }
 
 @media (min-width: 720px) {
-  :root { --rand: 32px; --kopf: 72px; }
-  .logo { width: 54px; height: 54px; }
+  :root { --rand: 32px; --kopf: 88px; }
+  .logo { width: 72px; height: 72px; }
   .poster { margin-left: 0; margin-right: 0; }
   .stufe-jetzt { margin-left: 0; margin-right: 0; }
+}
+
+@media (min-width: 1024px) {
+  :root { --kopf: 128px; --rand: 40px; }
+  .kopf { align-items: flex-start; padding-top: 20px; }
+  .logo { width: 112px; height: 112px; }
+  .menue-knopf { margin-top: 30px; }
+  main { padding-top: calc(var(--kopf) + 8px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
