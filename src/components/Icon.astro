@@ -1,0 +1,13 @@
+---
+// Icons aus der IBM Carbon-Bibliothek (32er-Raster), bewusst sparsam eingesetzt.
+const PFADE = {
+  add: '<path d="M17 15V8h-2v7H8v2h7v7h2v-7h7v-2z"/>',
+  subtract: '<path d="M8 15h16v2H8z"/>',
+  menu: '<path d="M4 6h24v2H4zM4 24h24v2H4zM4 12h24v2H4zM4 18h24v2H4z"/>',
+  close: '<path d="M17.414 16 24 9.414 22.586 8 16 14.586 9.414 8 8 9.414 14.586 16 8 22.586 9.414 24 16 17.414 22.586 24 24 22.586 17.414 16z"/>',
+  copy: '<path d="M28 10v18H10V10h18m0-2H10a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2Z"/><path d="M4 18H2V4a2 2 0 0 1 2-2h14v2H4Z"/>',
+  checkmark: '<path d="M13 24 4 15l1.414-1.414L13 21.171 26.586 7.586 28 9 13 24z"/>',
+};
+const { name, size = 20, class: extra = '', ...rest } = Astro.props;
+---
+<svg class={`icon icon-${name} ${extra}`.trim()} width={size} height={size} viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" {...rest} set:html={PFADE[name]} />

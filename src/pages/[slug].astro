@@ -1,0 +1,317 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { REZEPTE, SAISON, STUFEN, standard, md, kalorien, nachhaltigkeit, quellen } from '../lib/rezepte.js';
+import { teile, faktor, kg } from '../lib/menge.js';
+
+export function getStaticPaths() {
+  return REZEPTE.map((r) => ({ params: { slug: r.slug }, props: { r } }));
+}
+
+const { r } = Astro.props;
+const std = standard();
+const f = faktor(std.erwachsene, std.kinder, std.stufe.anteil, r.portionen_basis);
+const T = r.teile;
+const einkaufen = r.zutaten.filter((z) => z.gruppe === 'einkaufen');
+const grund = r.zutaten.filter((z) => z.gruppe !== 'einkaufen');
+const anzeige = (n) => r.zutaten.find((z) => z.name === n)?.anzeige || n;
+const kcal = kalorien(r);
+const oeko = nachhaltigkeit(r);
+const qs = quellen(r);
+const altTitel = Object.keys(T).find((k) => /Alternative/.test(k));
+const babyStufe = (id) => r.baby.find((b) => b.alter_monate === id);
+const posterDatei = r.poster_datei; // später: SVG unter /poster/<slug>.svg
+const eckdaten = [`aktiv ${r.zeit_aktiv_min} min`, `gesamt ${r.zeit_gesamt_min} min`, ...(r.geraete || [])].join(' · ');
+const tageslabel = r.woche === 'X' ? 'Alternative' : `Woche ${r.woche} · ${r.wochentag}`;
+
+const daten = {
+  basis: r.portionen_basis,
+  zutaten: Object.fromEntries(
+    [...r.zutaten, ...Object.values(r.saison || {}).flatMap((b) => b.zutaten || [])].map((z) => [
+      z.name, { menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, kcal: z.kcal_pro_100g, g: z.gewicht_g },
+    ]),
+  ),
+  einkaufen: einkaufen.filter((z) => !z.optional).map((z) => z.name),
+  saison: Object.fromEntries(Object.entries(r.saison || {}).map(([k, b]) => [k, (b.zutaten || []).map((z) => ({ name: z.name, ersetzt: z.ersetzt || null }))])),
+  stufen: STUFEN,
+  kcalErw: kcal.summe,
+};
+const abschnitte = [
+  ['zutaten', 'Zutaten'], ['saison', 'Saison'], ['kurz', 'Kurz'], ['kind', 'Kinderportion'],
+  ['ausfuehrlich', 'Ausführlich'], ['kalorien', 'Kalorien'], ['nachhaltigkeit', 'Nachhaltigkeit'], ['quellen', 'Quellen'],
+];
+---
+<Base titel={r.name} akzent={r.akzent} aktuell={r.slug}>
+  <article data-rezept={r.slug}>
+    <div class="kennung"><span>{tageslabel}</span><span>{r.typ}</span></div>
+    <h1>{r.name}</h1>
+    <p class="eckdaten">{eckdaten}</p>
+
+    <figure class="poster">
+      {posterDatei
+        ? <img src={`${import.meta.env.BASE_URL}poster/${posterDatei}`} alt={r.poster_alt || r.name} loading="eager" />
+        : <div class="platzhalter" role="img" aria-label={`Poster ${r.name} folgt`}><span>{r.id} · poster folgt</span></div>}
+    </figure>
+
+    <div class="portionen" id="portionen">
+      <div class="zaehler">
+        <span class="wer">Erwachsene<small>ca. {Math.round(kcal.summe / 10) * 10} kcal je Portion</small></span>
+        <span class="stepper" data-wer="erwachsene">
+          <button type="button" data-d="-1" aria-label="Eine Erwachsenenportion weniger"><Icon name="subtract" /></button>
+          <output aria-live="polite">{std.erwachsene}</output>
+          <button type="button" data-d="1" aria-label="Eine Erwachsenenportion mehr"><Icon name="add" /></button>
+        </span>
+      </div>
+      <div class="zaehler">
+        <span class="wer">Kinder<small class="kind-label">{std.stufe.label}</small></span>
+        <span class="stepper" data-wer="kinder">
+          <button type="button" data-d="-1" aria-label="Eine Kinderportion weniger"><Icon name="subtract" /></button>
+          <output aria-live="polite">{std.kinder}</output>
+          <button type="button" data-d="1" aria-label="Eine Kinderportion mehr"><Icon name="add" /></button>
+        </span>
+      </div>
+    </div>
+
+    <nav class="unternav" aria-label="Abschnitte">
+      <ul>{abschnitte.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ul>
+    </nav>
+
+    <section id="zutaten" class="rv">
+      <h2>Zutaten</h2>
+      <div class="gruppe-kopf">
+        <h3>Einkaufen</h3>
+        <button type="button" class="kopieren" data-kopieren><Icon name="copy" size={16} class="i-copy" /><Icon name="checkmark" size={16} class="i-ok" /><span>Liste kopieren</span></button>
+      </div>
+      <ul class="zutaten">
+        {einkaufen.map((z) => { const t = teile(z, f); return (
+          <li data-z={z.name}><span class="menge">{[t.menge, t.einheit].filter(Boolean).join(' ')}</span><span><span class="name">{t.name}</span>{z.optional && <span class="opt"> · optional</span>}{z.notiz && <span class="opt"> · {z.notiz}</span>}</span></li>
+        ); })}
+      </ul>
+      <p class="zusatz saison-zusatz"></p>
+      <div class="gruppe-kopf"><h3>Grundzutaten</h3></div>
+      <ul class="zutaten">
+        {grund.map((z) => { const t = teile(z, f); return (
+          <li data-z={z.name}><span class="menge">{[t.menge, t.einheit].filter(Boolean).join(' ')}</span><span><span class="name">{t.name}</span>{z.optional && <span class="opt"> · optional</span>}{z.notiz && <span class="opt"> · {z.notiz}</span>}</span></li>
+        ); })}
+      </ul>
+    </section>
+
+    <section id="saison" class="rv">
+      <h2>Saisonvorschlag</h2>
+      {Object.entries(r.saison || {}).map(([k, b]) => (
+        <div class:list={['saison-block', { an: k === std.saison }]} data-saison={k}>
+          <p class="zusatz">{SAISON[k]}</p>
+          <div class="fliess" set:html={md(r, b.text, f)} />
+          {(b.zutaten || []).length > 0 && (
+            <ul class="zutaten">
+              {b.zutaten.map((z) => { const t = teile(z, f); return (
+                <li data-z={z.name}><span class="menge">{[t.menge, t.einheit].filter(Boolean).join(' ')}</span><span><span class="name">{t.name}</span>{z.ersetzt && <span class="opt"> · statt {anzeige(z.ersetzt)}</span>}</span></li>
+              ); })}
+            </ul>
+          )}
+        </div>
+      ))}
+      {altTitel && (
+        <div class="alt-block karte" data-monate="12,1,2,3,4">
+          <h3>{altTitel}</h3>
+          <div class="fliess" set:html={md(r, T[altTitel], f)} />
+        </div>
+      )}
+    </section>
+
+    <section id="kurz" class="rv">
+      <h2>Zubereitung kurz</h2>
+      <div class="fliess" set:html={md(r, T['Zubereitung kurz'], f)} />
+    </section>
+
+    <section id="kind" class="rv">
+      <h2>Kinderportion</h2>
+      {STUFEN.map((s) => {
+        const b = s.rezept ? babyStufe(s.rezept) : null;
+        const inhalt = b
+          ? [['Abzweigen', b.was_abzweigen], ['Wann', b.wann], ['Form', b.konsistenz_form], ['Weglassen', b.weglassen]]
+          : [['Portion', 'eigene Portion vom Familienessen, ca. ' + Math.round(s.anteil * 100) + ' % einer Erwachsenenportion'], ['Würzen', s.salz]];
+        return (
+          <div class="stufe" data-stufe={s.id} data-anteil={s.anteil}>
+            <div class="stufe-jetzt" hidden={s.id !== std.stufe.id}>
+              <p class="label">jetzt: {s.label} · ca. {Math.round(s.anteil * 100)} % einer Erwachsenenportion</p>
+              <dl class="kind">{inhalt.map(([dt, dd]) => <><dt>{dt}</dt><dd>{dd}</dd></>)}</dl>
+            </div>
+            <details class="stufe-alt" hidden={s.id === std.stufe.id}>
+              <summary>{s.label}</summary>
+              <div><dl class="kind">{inhalt.map(([dt, dd]) => <><dt>{dt}</dt><dd>{dd}</dd></>)}</dl></div>
+            </details>
+          </div>
+        );
+      })}
+      <p class="hinweis">Die Stufe wechselt automatisch mit dem Alter. Salz und Gewürze kommen immer erst nach dem Abzweigen dazu [<a href="#q6">6</a>].</p>
+    </section>
+
+    <section id="ausfuehrlich" class="rv">
+      <h2>Zubereitung ausführlich</h2>
+      <div class="fliess" set:html={md(r, T['Zubereitung ausführlich'], f)} />
+      {T['Tipp'] && <div class="karte"><h3>Tipp</h3><div class="fliess" set:html={md(r, T['Tipp'], f)} /></div>}
+    </section>
+
+    <section id="kalorien" class="rv">
+      <h2>Kalorien</h2>
+      <p class="grosszahl">ca. {Math.round(kcal.summe / 10) * 10}<small>kcal je Erwachsenenportion</small></p>
+      <p class="zusatz kind-kcal"></p>
+      <div class="balken" aria-hidden="true">
+        {kcal.liste.map((x, i) => <i style={`width:${(x.kcal / kcal.summe * 100).toFixed(1)}%;--o:${Math.max(.2, 1 - i * .12).toFixed(2)}`} />)}
+      </div>
+      <p class="beitraege">
+        {kcal.liste.map((x) => <span>{x.name} <b>{Math.round(x.kcal)}</b></span>)}
+      </p>
+      <p class="hinweis">Richtwerte je 100 g, an den Bundeslebensmittelschlüssel angelehnt [<a href="#q10">10</a>]; optionale Zutaten sind nicht eingerechnet. Eine Portion ist auf 650–800 kcal ausgelegt, also etwa eine von drei Tagesmahlzeiten.</p>
+      {T['Nährstoffe'] && <div class="karte"><h3>Nährstoffe</h3><div class="fliess" set:html={md(r, T['Nährstoffe'], f)} /></div>}
+    </section>
+
+    <section id="nachhaltigkeit" class="rv">
+      <h2>Nachhaltigkeit</h2>
+      <div class="zwei">
+        <div>
+          <p class="grosszahl klein">ca. {kg(oeko.co2)} kg</p>
+          <p class="zusatz">CO₂e je Erwachsenenportion</p>
+        </div>
+        <div>
+          <p class="grosszahl klein">ca. {kg(oeko.mi)} kg</p>
+          <p class="zusatz">Materialinput (MIPS)</p>
+        </div>
+      </div>
+      <h3>Größte Anteile</h3>
+      <p class="beitraege">
+        {oeko.top.map((x) => <span>{x.name} <b>{Math.round(x.co2 * 1000)} g CO₂e</b></span>)}
+      </p>
+      <p class="beitraege">
+        {oeko.topMi.map((x) => <span>{x.name} <b>{kg(x.mi)} kg Material</b></span>)}
+      </p>
+      <p class="hinweis">
+        Grobe Schätzung aus den Zutaten „an der Supermarktkasse“, ohne Energie fürs Kochen. CO₂e nach ifeu [<a href="#q17">17</a>],
+        Materialinput nach Wuppertal Institut [<a href="#q18">18</a>]. Für {oeko.naeherungen} Zutaten gibt es keinen eigenen Wert, dort steht ein ähnliches Lebensmittel;
+        Gewürze und Salz fehlen ganz ({oeko.abdeckung > 0.995 ? 'mehr als 99' : Math.round(oeko.abdeckung * 100)} % des Gewichts sind erfasst).
+        Zum Vergleich, inklusive Kochen: Lasagne mit Rinderhack 1,6 kg, Penne Napoli 0,6 kg CO₂e je Portion [<a href="#q17">17</a>].
+      </p>
+    </section>
+
+    <section id="quellen" class="rv">
+      <h2>Quellen</h2>
+      <ol class="quellen">
+        {qs.map((q) => (
+          <li id={q.id}>
+            <span class="nr">{q.id.slice(1)}</span>
+            <span>{q.titel}
+              {q.herkunft.startsWith('http') ? <small><a href={q.herkunft} rel="noopener">{q.herkunft.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]}</a> · {q.wofuer}</small> : <small>{q.herkunft} · {q.wofuer}</small>}
+            </span>
+          </li>
+        ))}
+      </ol>
+      {T['Entscheidungen'] && (
+        <details>
+          <summary>Entscheidungen zu diesem Gericht</summary>
+          <div class="fliess" set:html={md(r, T['Entscheidungen'], f)} />
+        </details>
+      )}
+    </section>
+  </article>
+
+  <script type="application/json" id="rezept-daten" set:html={JSON.stringify(daten)} />
+  <script>
+    import { teile, text, html, faktor } from '../lib/menge.js';
+    import { stufeFuer } from '../data/kinder.js';
+    import { berlinHeute } from '../lib/heute.js';
+    import { saisonFuer } from '../lib/saison.js';
+
+    const D = JSON.parse(document.getElementById('rezept-daten').textContent);
+    const heute = berlinHeute();
+    const stufe = stufeFuer(heute.tag);
+    const saison = saisonFuer(heute.m);
+    const merk = (k, v) => { try { v === undefined ? 0 : sessionStorage.setItem(k, v); return +sessionStorage.getItem(k); } catch { return NaN; } };
+    const st = {
+      erwachsene: Number.isFinite(merk('erw')) && merk('erw') > 0 ? merk('erw') : 2,
+      kinder: Number.isFinite(merk('kind')) && sessionStorage.getItem('kind') !== null ? merk('kind') : 1,
+    };
+
+    // Saison
+    document.querySelectorAll('.saison-block').forEach((el) => el.classList.toggle('an', el.dataset.saison === saison));
+    document.querySelectorAll('.alt-block').forEach((el) => el.classList.toggle('an', el.dataset.monate.split(',').map(Number).includes(heute.m)));
+    const saisonZut = D.saison[saison] || [];
+    const ersetzt = new Set(saisonZut.map((z) => z.ersetzt).filter(Boolean));
+
+    // Kinderstufe
+    document.querySelectorAll('.stufe').forEach((el) => {
+      const an = el.dataset.stufe === stufe.id;
+      el.querySelector('.stufe-jetzt').hidden = !an;
+      el.querySelector('.stufe-alt').hidden = an;
+    });
+    document.querySelector('.kind-label').textContent = stufe.label;
+    const babyWort = stufe.id === 's1' || stufe.id === 's2';
+    document.querySelectorAll('.kind-wort').forEach((el) => {
+      el.textContent = babyWort ? (el.dataset.n === 'p' ? 'Baby-Portionen' : 'Baby-Portion') : (el.dataset.n === 'p' ? 'Kinderportionen' : 'Kinderportion');
+    });
+
+    function zeichnen(blinken) {
+      const f = faktor(st.erwachsene, st.kinder, stufe.anteil, D.basis);
+      document.querySelectorAll('[data-z]').forEach((el) => {
+        const z = D.zutaten[el.dataset.z]; if (!z) return;
+        if (el.classList.contains('m')) {
+          const neu = html(z, f);
+          if (el.innerHTML !== neu) { el.innerHTML = neu; if (blinken) { el.classList.add('neu'); setTimeout(() => el.classList.remove('neu'), 600); } }
+        } else {
+          const t = teile(z, f);
+          el.querySelector('.menge').textContent = [t.menge, t.einheit].filter(Boolean).join(' ');
+          el.querySelector('.name').textContent = t.name;
+        }
+      });
+      document.querySelectorAll('.stepper').forEach((s) => {
+        const v = st[s.dataset.wer];
+        s.querySelector('output').textContent = v;
+        s.querySelector('[data-d="-1"]').disabled = s.dataset.wer === 'erwachsene' ? v <= 1 : v <= 0;
+        s.querySelector('[data-d="1"]').disabled = v >= 8;
+      });
+      document.body.classList.toggle('ohne-kind', st.kinder === 0);
+      const kk = document.querySelector('.kind-kcal');
+      if (kk) kk.textContent = `Kinderportion (${stufe.label}): ca. ${Math.round((D.kcalErw * stufe.anteil) / 10) * 10} kcal`;
+      // Ersetzte Zutaten in der Einkaufsliste markieren
+      document.querySelectorAll('#zutaten li[data-z]').forEach((li) => li.classList.toggle('ersetzt', ersetzt.has(li.dataset.z)));
+      const sz = document.querySelector('.saison-zusatz');
+      if (sz) sz.textContent = saisonZut.length ? `Beim Kopieren kommt der Saisonvorschlag dazu${ersetzt.size ? ', ersetzte Zutaten fallen weg' : ''}.` : '';
+    }
+
+    document.querySelectorAll('.stepper button').forEach((b) => b.addEventListener('click', () => {
+      const wer = b.closest('.stepper').dataset.wer;
+      st[wer] = Math.max(wer === 'erwachsene' ? 1 : 0, Math.min(8, st[wer] + Number(b.dataset.d)));
+      merk(wer === 'erwachsene' ? 'erw' : 'kind', st[wer]);
+      zeichnen(true);
+    }));
+
+    // Einkaufsliste kopieren: eine Zutat pro Zeile, für Apple Erinnerungen
+    document.querySelector('[data-kopieren]').addEventListener('click', async (e) => {
+      const f = faktor(st.erwachsene, st.kinder, stufe.anteil, D.basis);
+      const namen = [...D.einkaufen.filter((n) => !ersetzt.has(n)), ...saisonZut.map((z) => z.name).filter((n) => D.zutaten[n] && !D.einkaufen.includes(n))];
+      const zeilen = namen.map((n) => text(D.zutaten[n], f)).join('\n');
+      const knopf = e.currentTarget;
+      try {
+        await navigator.clipboard.writeText(zeilen);
+      } catch {
+        const ta = Object.assign(document.createElement('textarea'), { value: zeilen });
+        document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      }
+      const t = knopf.querySelector('span');
+      knopf.classList.add('ok'); t.textContent = 'kopiert';
+      setTimeout(() => { knopf.classList.remove('ok'); t.textContent = 'Liste kopieren'; }, 1800);
+    });
+
+    // Untermenü: aktiven Abschnitt hervorheben
+    const links = [...document.querySelectorAll('.unternav a')];
+    const spy = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      links.forEach((a) => a.classList.toggle('aktiv', a.hash === '#' + e.target.id));
+      const a = links.find((x) => x.hash === '#' + e.target.id);
+      a?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    }), { rootMargin: '-35% 0px -60% 0px' });
+    document.querySelectorAll('article section[id]').forEach((s) => spy.observe(s));
+
+    zeichnen(false);
+  </script>
+</Base>

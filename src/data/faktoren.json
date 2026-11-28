@@ -1,0 +1,638 @@
+{
+ "kartoffeln_festkochend": {
+  "co2": 0.2,
+  "co2_basis": "Kartoffeln, frisch",
+  "mi": 1.38,
+  "mi_basis": "Kartoffeln"
+ },
+ "kartoffeln_mehlig": {
+  "co2": 0.2,
+  "co2_basis": "Kartoffeln, frisch",
+  "mi": 1.38,
+  "mi_basis": "Kartoffeln"
+ },
+ "speisequark": {
+  "co2": 2.4,
+  "co2_basis": "Quark, Magerquark",
+  "mi": 16.65,
+  "mi_basis": "Sahnequark"
+ },
+ "speisequark_20": {
+  "co2": 2.9,
+  "co2_basis": "~ Mittel aus Mager- und 40-%-Quark",
+  "mi": 16.65,
+  "mi_basis": "Sahnequark"
+ },
+ "mineralwasser": {
+  "co2": 0.2,
+  "co2_basis": "~ Mineralwasser, Glasmehrweg",
+  "mi": 0,
+  "mi_basis": "vernachlässigt"
+ },
+ "paprika_rot": {
+  "co2": 0.6,
+  "co2_basis": "Paprika",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "paprika": {
+  "co2": 0.6,
+  "co2_basis": "Paprika",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "salatgurke": {
+  "co2": 0.4,
+  "co2_basis": "Salatgurke",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "essiggurken": {
+  "co2": 1.3,
+  "co2_basis": "~ Rote Beete, Glas (Glaskonserve)",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "petersilie": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola (Blattgrün)",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "fruehlingszwiebel": {
+  "co2": 0.2,
+  "co2_basis": "~ Zwiebeln",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "leinoel": {
+  "co2": 3.3,
+  "co2_basis": "~ Rapsöl",
+  "mi": 11.81,
+  "mi_basis": "Rapsöl"
+ },
+ "eier": {
+  "co2": 3.0,
+  "co2_basis": "Ei",
+  "mi": 4.06,
+  "mi_basis": "Eier"
+ },
+ "rote_bete_gegart": {
+  "co2": 1.3,
+  "co2_basis": "~ Rote Beete, Glas",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "rote_bete": {
+  "co2": 0.2,
+  "co2_basis": "Rote Beete, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "moehren": {
+  "co2": 0.1,
+  "co2_basis": "Karotten",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kresse": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "baerlauch": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "schnittlauch": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "radieschen": {
+  "co2": 0.2,
+  "co2_basis": "~ Rettich",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kohlrabi": {
+  "co2": 0.2,
+  "co2_basis": "Kohlrabi",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "tomaten": {
+  "co2": 0.8,
+  "co2_basis": "Tomaten, frisch, Durchschnitt",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "dill": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kuerbiskerne": {
+  "co2": 1.5,
+  "co2_basis": "~ Sonnenblumenkerne",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "feldsalat": {
+  "co2": 0.3,
+  "co2_basis": "Feldsalat",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "zwiebel": {
+  "co2": 0.2,
+  "co2_basis": "Zwiebeln",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "rote_zwiebel": {
+  "co2": 0.2,
+  "co2_basis": "Zwiebeln",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "knoblauch": {
+  "co2": 0.2,
+  "co2_basis": "~ Zwiebeln",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "staudensellerie": {
+  "co2": 0.2,
+  "co2_basis": "Sellerie",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "knollensellerie": {
+  "co2": 0.2,
+  "co2_basis": "Sellerie",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "rapsoel": {
+  "co2": 3.3,
+  "co2_basis": "Rapsöl",
+  "mi": 11.81,
+  "mi_basis": "Rapsöl"
+ },
+ "olivenoel": {
+  "co2": 3.2,
+  "co2_basis": "Olivenöl",
+  "mi": 11.81,
+  "mi_basis": "Rapsöl"
+ },
+ "rote_linsen": {
+  "co2": 1.2,
+  "co2_basis": "Linsen, getrocknet",
+  "mi": 5.09,
+  "mi_basis": "~ Körnererbse (Hülsenfrüchte, trocken)"
+ },
+ "tomatenmark": {
+  "co2": 4.3,
+  "co2_basis": "Tomatenmark",
+  "mi": 8.28,
+  "mi_basis": "~ Kartoffeln × 6 (Konzentrat)"
+ },
+ "tomaten_gehackt": {
+  "co2": 1.8,
+  "co2_basis": "Tomaten, passiert, Dose",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "tomaten_stueckig": {
+  "co2": 1.8,
+  "co2_basis": "~ Tomaten, passiert, Dose",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "tomaten_passiert": {
+  "co2": 1.6,
+  "co2_basis": "Tomaten, passiert, Verbundkarton",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "wasser": {
+  "co2": 0.0,
+  "co2_basis": "Leitungswasser",
+  "mi": 0,
+  "mi_basis": "vernachlässigt"
+ },
+ "vollkornnudeln": {
+  "co2": 0.7,
+  "co2_basis": "Nudeln",
+  "mi": 5.4,
+  "mi_basis": "Weizenmehl"
+ },
+ "lasagneplatten": {
+  "co2": 0.7,
+  "co2_basis": "~ Nudeln",
+  "mi": 5.4,
+  "mi_basis": "Weizenmehl"
+ },
+ "ramen_nudeln": {
+  "co2": 0.7,
+  "co2_basis": "~ Nudeln",
+  "mi": 5.4,
+  "mi_basis": "Weizenmehl"
+ },
+ "walnuesse": {
+  "co2": 0.9,
+  "co2_basis": "Walnüsse",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "pastinake": {
+  "co2": 0.2,
+  "co2_basis": "~ Sellerie (Wurzelgemüse)",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "lauch": {
+  "co2": 0.2,
+  "co2_basis": "Lauch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "babyspinat": {
+  "co2": 0.2,
+  "co2_basis": "Spinat, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "zucchini": {
+  "co2": 0.2,
+  "co2_basis": "Zucchini",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "hokkaido": {
+  "co2": 0.2,
+  "co2_basis": "Kürbis",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "hirse": {
+  "co2": 0.7,
+  "co2_basis": "~ Dinkel, Reisersatz",
+  "mi": 3.54,
+  "mi_basis": "~ Weizen"
+ },
+ "buchweizen": {
+  "co2": 0.7,
+  "co2_basis": "~ Dinkel, Reisersatz",
+  "mi": 3.54,
+  "mi_basis": "~ Weizen"
+ },
+ "brokkoli": {
+  "co2": 0.3,
+  "co2_basis": "Brokkoli, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "hartkaese_veg": {
+  "co2": 6.0,
+  "co2_basis": "Käse, Hartkäse",
+  "mi": 43.0,
+  "mi_basis": "Käse (Finnland)"
+ },
+ "kaese_gerieben": {
+  "co2": 5.7,
+  "co2_basis": "Käse, Durchschnitt",
+  "mi": 43.0,
+  "mi_basis": "Käse (Finnland)"
+ },
+ "butter": {
+  "co2": 9.0,
+  "co2_basis": "Butter",
+  "mi": 78.72,
+  "mi_basis": "Butter"
+ },
+ "zitrone": {
+  "co2": 0.3,
+  "co2_basis": "~ Orange",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "limette": {
+  "co2": 0.3,
+  "co2_basis": "~ Orange",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "gruenkohl": {
+  "co2": 0.3,
+  "co2_basis": "Grünkohl, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "erbsen": {
+  "co2": 1.2,
+  "co2_basis": "Erbsen, gefroren",
+  "mi": 2.04,
+  "mi_basis": "~ Körnererbse × 0,4 (gegarte Dosenware)"
+ },
+ "spargel_gruen": {
+  "co2": 0.7,
+  "co2_basis": "Spargel",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "basilikum": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "champignons": {
+  "co2": 1.3,
+  "co2_basis": "Champignons, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kraeuterseitlinge": {
+  "co2": 1.3,
+  "co2_basis": "~ Champignons, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "rosenkohl": {
+  "co2": 0.3,
+  "co2_basis": "Rosenkohl, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "basmatireis": {
+  "co2": 3.1,
+  "co2_basis": "Reis",
+  "mi": 3.54,
+  "mi_basis": "~ Weizen"
+ },
+ "tofu": {
+  "co2": 1.0,
+  "co2_basis": "Tofu",
+  "mi": 2.42,
+  "mi_basis": "~ Soja × 0,4"
+ },
+ "ingwer": {
+  "co2": 0.2,
+  "co2_basis": "~ Zwiebeln",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "weisskohl": {
+  "co2": 0.1,
+  "co2_basis": "Weißkohl",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "spitzkohl": {
+  "co2": 0.1,
+  "co2_basis": "~ Weißkohl",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "chinakohl": {
+  "co2": 0.1,
+  "co2_basis": "~ Weißkohl",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "wirsing": {
+  "co2": 0.1,
+  "co2_basis": "~ Weißkohl",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "sauerkraut": {
+  "co2": 0.7,
+  "co2_basis": "~ Rotkohl, Glas",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "aubergine": {
+  "co2": 0.2,
+  "co2_basis": "Aubergine",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "zuckerschoten": {
+  "co2": 0.4,
+  "co2_basis": "~ Erbsen, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "gruene_bohnen": {
+  "co2": 0.8,
+  "co2_basis": "Bohnen, frisch",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "feta": {
+  "co2": 7.0,
+  "co2_basis": "Käse, Feta",
+  "mi": 43.0,
+  "mi_basis": "Käse (Finnland)"
+ },
+ "weisse_bohnen": {
+  "co2": 1.3,
+  "co2_basis": "Bohnen, Dose",
+  "mi": 2.04,
+  "mi_basis": "~ Körnererbse × 0,4 (gegarte Dosenware)"
+ },
+ "schwarze_bohnen": {
+  "co2": 1.3,
+  "co2_basis": "~ Bohnen, Dose",
+  "mi": 2.04,
+  "mi_basis": "~ Körnererbse × 0,4 (gegarte Dosenware)"
+ },
+ "kichererbsen": {
+  "co2": 1.3,
+  "co2_basis": "Kichererbsen, Dose",
+  "mi": 2.04,
+  "mi_basis": "~ Körnererbse × 0,4 (gegarte Dosenware)"
+ },
+ "cherrytomaten": {
+  "co2": 0.9,
+  "co2_basis": "Tomaten, Kirschtomaten",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "gruener_salat": {
+  "co2": 0.4,
+  "co2_basis": "~ Salatmischung",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "chicoree": {
+  "co2": 0.3,
+  "co2_basis": "~ Feldsalat",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kopfsalat": {
+  "co2": 0.4,
+  "co2_basis": "~ Salatmischung",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "endivie": {
+  "co2": 0.4,
+  "co2_basis": "~ Salatmischung",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "apfel": {
+  "co2": 0.3,
+  "co2_basis": "Apfel, Durchschnitt",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "blumenkohl": {
+  "co2": 0.2,
+  "co2_basis": "Blumenkohl",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kokosmilch": {
+  "co2": 2.3,
+  "co2_basis": "~ Kokosöl (anteilig, grobe Näherung)",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "milch": {
+  "co2": 1.4,
+  "co2_basis": "Milch, Vollmilch",
+  "mi": 3.41,
+  "mi_basis": "Milch"
+ },
+ "sonnenblumenkerne": {
+  "co2": 1.5,
+  "co2_basis": "Sonnenblumenkerne",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "frischkaese": {
+  "co2": 5.5,
+  "co2_basis": "Käse, Frischkäse",
+  "mi": 18.7,
+  "mi_basis": "Doppelrahmfrischkäse"
+ },
+ "koriandergruen": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "kraeuter_frisch": {
+  "co2": 0.3,
+  "co2_basis": "~ Rucola",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "sahne": {
+  "co2": 4.2,
+  "co2_basis": "Sahne",
+  "mi": 15.89,
+  "mi_basis": "Schlagsahne"
+ },
+ "vollkornbrot": {
+  "co2": 0.6,
+  "co2_basis": "Brot, Mischbrot",
+  "mi": 2.74,
+  "mi_basis": "Mischbrot (Finnland)"
+ },
+ "sojamilch": {
+  "co2": 0.4,
+  "co2_basis": "Milch-Ersatz, Sojamilch",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "erdnussmus": {
+  "co2": 2.0,
+  "co2_basis": "Erdnussbutter",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "tahini": {
+  "co2": 2.0,
+  "co2_basis": "~ Erdnussbutter",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "pak_choi": {
+  "co2": 0.1,
+  "co2_basis": "~ Weißkohl",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "edamame": {
+  "co2": 1.2,
+  "co2_basis": "~ Erbsen, gefroren",
+  "mi": 2.04,
+  "mi_basis": "~ Körnererbse × 0,4 (gegarte Dosenware)"
+ },
+ "sojasprossen": {
+  "co2": 0.4,
+  "co2_basis": "~ Salatmischung",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "erdnuesse": {
+  "co2": 0.8,
+  "co2_basis": "Erdnüsse",
+  "mi": 6.06,
+  "mi_basis": "~ Soja (Ölsaaten/Nüsse)"
+ },
+ "ricotta": {
+  "co2": 5.5,
+  "co2_basis": "~ Käse, Frischkäse",
+  "mi": 16.65,
+  "mi_basis": "Sahnequark"
+ },
+ "suesskartoffel": {
+  "co2": 0.6,
+  "co2_basis": "~ Avocado (Importgemüse, grobe Näherung)",
+  "mi": 1.38,
+  "mi_basis": "Kartoffeln"
+ },
+ "mais": {
+  "co2": 1.2,
+  "co2_basis": "Mais, Dose",
+  "mi": 2.04,
+  "mi_basis": "~ Körnererbse × 0,4 (gegarte Dosenware)"
+ },
+ "avocado": {
+  "co2": 0.6,
+  "co2_basis": "Avocado",
+  "mi": 1.38,
+  "mi_basis": "~ Kartoffeln (Feldgemüse, Näherung)"
+ },
+ "joghurt": {
+  "co2": 1.7,
+  "co2_basis": "Joghurt, natur",
+  "mi": 3.83,
+  "mi_basis": "Joghurt"
+ },
+ "haferflocken": {
+  "co2": 0.6,
+  "co2_basis": "Haferflocken",
+  "mi": 4.63,
+  "mi_basis": "Hafer"
+ },
+ "gemuesebruehe": {
+  "co2": 0.0,
+  "co2_basis": "vernachlässigt",
+  "mi": 0,
+  "mi_basis": "vernachlässigt"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "q1": {
+  "titel": "Verbraucherzentrale: Welches Gemüse hat im Mai Saison?",
+  "herkunft": "https://www.verbraucherzentrale.de/node/98129",
+  "wofuer": "Brokkoli-Saison Mai bis November"
+ },
+ "q2": {
+  "titel": "HUK: Saisonkalender Obst und Gemüse",
+  "herkunft": "https://www.huk.de/gesundheit-vorsorge-vermoegen/ratgeber/kochrezepte/saisonkalender.html",
+  "wofuer": "Grünkohl Nov–Feb, Rosenkohl/Topinambur Okt–März, Lagerware ganzjährig"
+ },
+ "q3": {
+  "titel": "LECKER: Buchweizen kochen",
+  "herkunft": "https://www.lecker.de/buchweizen-kochen-80967.html",
+  "wofuer": "Buchweizen 1:2, ca. 25 Min (Abgleich)"
+ },
+ "q4": {
+  "titel": "REWE: Hirse-Brokkoli-Auflauf",
+  "herkunft": "https://www.rewe.de/rezepte/hirse-brokkoli-auflauf/",
+  "wofuer": "Hirse waschen (Bitterstoffe), Backzeit Hirse-Auflauf"
+ },
+ "q5": {
+  "titel": "LECKER: Ofenfrittata mit Spinat und Ricotta",
+  "herkunft": "https://www.lecker.de/ofenfrittata-mit-spinat-und-ricotta-71109.html",
+  "wofuer": "Frittata 200 °C O/U bzw. 180 °C Umluft, ca. 20 Min"
+ },
+ "q6": {
+  "titel": "Verbraucherzentrale NRW: Beikost für Ihr Baby",
+  "herkunft": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/beikost-fuer-ihr-baby-bereit-fuer-den-brei-62024",
+  "wofuer": "nicht nachwürzen, kein Honig im 1. Jahr, Familientisch ab 10. Monat"
+ },
+ "q7": {
+  "titel": "gesundheit.gv.at: Baby-Ernährung",
+  "herkunft": "https://www.gesundheit.gv.at/leben/eltern/nach-der-geburt/baby/baby-ernaehrung1.html",
+  "wofuer": "Salz, Schärfe, Zucker, Honig ungeeignet; Honig-Sporen"
+ },
+ "q8": {
+  "titel": "Gesundheitsförderung Schweiz: Ernährung im 1. Lebensjahr",
+  "herkunft": "https://gesundheitsfoerderung.ch/sites/default/files/2023-01/Ernaehrung_im_1._Lebensjahr_deutsch_0.pdf",
+  "wofuer": "Vollmilch, Quark, Käse ab 13. Monat; Übergang zur Familienkost"
+ },
+ "q9": {
+  "titel": "eatright.org: Baby-Led Weaning",
+  "herkunft": "https://www.eatright.org/health/pregnancy/babys-first-foods/baby-led-weaning",
+  "wofuer": "Beaufsichtigen, Würgen vs. Verschlucken, Erste Hilfe"
+ },
+ "q10": {
+  "titel": "Max Rubner-Institut: Bundeslebensmittelschlüssel (BLS)",
+  "herkunft": "https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/",
+  "wofuer": "Referenz für kcal-Werte (seit 12/2025 kostenfrei); Werte hier nur geschätzt"
+ },
+ "q11": {
+  "titel": "Eigene Rezeptsammlung",
+  "herkunft": "privat",
+  "wofuer": "Grundrezept"
+ },
+ "q12": {
+  "titel": "Eigene Ideensammlung",
+  "herkunft": "privat",
+  "wofuer": "Idee für das Gericht"
+ },
+ "q13": {
+  "titel": "Eigene Planung",
+  "herkunft": "privat",
+  "wofuer": "Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison"
+ },
+ "q14": {
+  "titel": "Claude-Richtwerte Dampfgarer",
+  "herkunft": "Allgemeinwissen, nicht mit Miele-Handbuch abgeglichen",
+  "wofuer": "Garzeiten"
+ },
+ "q15": {
+  "titel": "Claude-Richtwerte Saison NRW",
+  "herkunft": "Allgemeinwissen, über q1/q2 hinaus nicht einzeln geprüft",
+  "wofuer": "übrige Saisonzuordnungen"
+ },
+ "q16": {
+  "titel": "Eigene Rezeptsammlung",
+  "herkunft": "privat",
+  "wofuer": "Grundrezept, inspiriert von Tantanmen bei Mosch Mosch"
+ },
+ "q17": {
+  "titel": "ifeu (2020): Ökologische Fußabdrücke von Lebensmitteln und Gerichten in Deutschland",
+  "herkunft": "https://www.umweltbundesamt.de/sites/default/files/medien/6232/dokumente/ifeu_2020_oekologische-fussabdruecke-von-lebensmitteln.pdf",
+  "wofuer": "CO₂-Fußabdruck je kg Lebensmittel (Tabellen 1–5)"
+ },
+ "q18": {
+  "titel": "Wuppertal Institut (2014): Materialintensität von Materialien, Energieträgern, Transportleistungen, Lebensmitteln",
+  "herkunft": "https://wupperinst.org/uploads/tx_wupperinst/MIT_2014.pdf",
+  "wofuer": "Materialinput (MIPS) je kg Lebensmittel; abiotisch + biotisch + Erosion, Werte für Deutschland"
+ },
+ "q19": {
+  "titel": "DGE: Referenzwerte für die Energiezufuhr",
+  "herkunft": "https://www.dge.de/wissenschaft/referenzwerte/energie/",
+  "wofuer": "Anteil einer Kinderportion an der Erwachsenenportion (Richtwerte nach Alter, PAL 1,4)"
+ },
+ "q20": {
+  "titel": "Annahme Kinderportion im 1. Lebensjahr",
+  "herkunft": "eigene Schätzung",
+  "wofuer": "Beikost-Anteil am Abendessen 6–12 Monate; Milch bleibt Hauptnahrung"
+ }
+}

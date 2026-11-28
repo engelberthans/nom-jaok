@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { plan, rotation } from '../lib/rezepte.js';
+const p = plan();
+const base = import.meta.env.BASE_URL;
+---
+<Base titel="Heute">
+  <script is:inline define:vars={{ p, base }}>
+    // Sofort zum heutigen Gericht: ungerade KW = Woche A, gerade KW = Woche B (deutsche Zeit).
+    (function () {
+      var s = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Berlin' }).split('-').map(Number);
+      var t = new Date(Date.UTC(s[0], s[1] - 1, s[2]));
+      var wt = (t.getUTCDay() + 6) % 7;
+      t.setUTCDate(t.getUTCDate() - wt + 3);
+      var erster = new Date(Date.UTC(t.getUTCFullYear(), 0, 4));
+      var kw = 1 + Math.round(((t - erster) / 864e5 - 3 + ((erster.getUTCDay() + 6) % 7)) / 7);
+      location.replace(base + p[kw % 2 === 1 ? 'A' : 'B'][wt] + '/');
+    })();
+  </script>
+  <div class="kennung"><span>Heute</span></div>
+  <h1>Was gibt es heute?</h1>
+  <p>Einen Moment, das heutige Gericht wird geöffnet. Ohne JavaScript geht es über das Menü oder hier:</p>
+  <ul>
+    {['A', 'B'].map((w) => rotation(w).map((r) => <li><a href={`${base}${r.slug}/`}>Woche {w} · {r.wochentag}: {r.name}</a></li>))}
+  </ul>
+</Base>

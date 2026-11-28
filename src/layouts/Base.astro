@@ -1,0 +1,147 @@
+---
+import '../styles/global.css';
+import logo from '../assets/logo.svg?raw';
+import { rotation, alternativen, plan } from '../lib/rezepte.js';
+import Icon from '../components/Icon.astro';
+
+const { titel, beschreibung = 'Unser Essensplan: vegetarisch, im Zwei-Wochen-Rhythmus.', akzent, aktuell } = Astro.props;
+const kurz = (t) => t.slice(0, 2);
+const gruppen = [
+  { titel: 'Alternativen', liste: alternativen().map((r) => ({ r, tag: '' })) },
+  { titel: 'Woche A · ungerade Kalenderwochen', liste: rotation('A').map((r) => ({ r, tag: kurz(r.wochentag) })) },
+  { titel: 'Woche B · gerade Kalenderwochen', liste: rotation('B').map((r) => ({ r, tag: kurz(r.wochentag) })) },
+];
+let i = 0;
+const base = import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{titel ? `${titel} · Leckermäulchen Institut` : 'Leckermäulchen Institut'}</title>
+    <meta name="description" content={beschreibung} />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#F3ECDF" />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body style={akzent ? `--akzent:${akzent}` : undefined}>
+    <header class="kopf">
+      <a class="logo" href={base} aria-label="Zum heutigen Gericht" set:html={logo} />
+      <button class="menue-knopf" aria-expanded="false" aria-controls="menue">
+        <span class="wort">menü</span><Icon name="menu" class="auf" /><Icon name="close" class="zu" />
+      </button>
+    </header>
+
+    <div class="menue" id="menue" aria-hidden="true">
+      <nav aria-label="Gerichte">
+        <ul>
+          <li style={`--i:${i++}`}><a class="heute-link" href={base}><span class="tag">→</span><span class="n">Heute</span></a></li>
+        </ul>
+        {gruppen.map((g) => (
+          <>
+            <h2>{g.titel}</h2>
+            <ul>
+              {g.liste.map(({ r, tag }) => (
+                <li style={`--i:${i++}`}>
+                  <a href={`${base}${r.slug}/`} data-slug={r.slug} aria-current={aktuell === r.slug ? 'page' : undefined}>
+                    <span class="tag">{tag}</span><span class="n">{r.name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
+        ))}
+      </nav>
+    </div>
+
+    <main><slot /></main>
+
+    <footer class="fuss">
+      <span>Leckermäulchen Institut</span>
+      <nav><a href={`${base}impressum/`}>Impressum</a><a href={`${base}datenschutz/`}>Datenschutz</a></nav>
+    </footer>
+
+    <script type="application/json" id="plan" set:html={JSON.stringify(plan())} />
+    <script>
+      import { heutigesGericht } from '../lib/heute.js';
+
+      const body = document.body;
+      const knopf = document.querySelector('.menue-knopf');
+      const menue = document.getElementById('menue');
+      const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Heutiges Gericht im Menü markieren
+      try {
+        const plan = JSON.parse(document.getElementById('plan').textContent);
+        const h = heutigesGericht(plan);
+        const a = menue.querySelector(`a[data-slug="${h.slug}"]`);
+        if (a) { const t = a.querySelector('.tag'); t.textContent = 'heute'; t.classList.add('heute'); }
+      } catch {}
+
+      // Menü
+      function setzeMenue(offen) {
+        body.classList.toggle('menue-offen', offen);
+        knopf.setAttribute('aria-expanded', String(offen));
+        menue.setAttribute('aria-hidden', String(!offen));
+        knopf.querySelector('.wort').textContent = offen ? 'schließen' : 'menü';
+      }
+      knopf.addEventListener('click', () => setzeMenue(!body.classList.contains('menue-offen')));
+      addEventListener('keydown', (e) => { if (e.key === 'Escape') setzeMenue(false); });
+      menue.addEventListener('click', (e) => { if (e.target.closest('a')) setzeMenue(false); });
+
+      // Kopf beim Runterscrollen ausblenden, beim Hochscrollen zeigen
+      let letzte = scrollY, weg = 0;
+      function kopf() {
+        const y = scrollY, d = y - letzte;
+        body.classList.toggle('gescrollt', y > 4);
+        if (body.classList.contains('menue-offen')) { letzte = y; return; }
+        if (y < 80) body.classList.remove('kopf-zu');
+        else if (d > 0) { weg += d; if (weg > 24) body.classList.add('kopf-zu'); }
+        else if (d < 0) { weg = 0; body.classList.remove('kopf-zu'); }
+        letzte = y;
+      }
+
+      // Zunge: wandert beim Scrollen am Mund entlang von rechts nach links,
+      // verschwindet im linken Mundwinkel und taucht rechts wieder auf.
+      // Mittelpunkt und Winkel stammen aus der Geometrie des Logos.
+      const zunge = document.getElementById('zunge');
+      const C = [531.41, 531.53], START = 30, ENDE = 90, TIEFE = 118, STRECKE = 1100;
+      const ein = (t) => (t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+      function zungeSetzen() {
+        if (!zunge || ruhig) return;
+        const p = (scrollY % STRECKE) / STRECKE;
+        let w = START, s = 0;
+        if (p < .62) w = START + (ENDE - START) * ein(p / .62);
+        else if (p < .76) { w = ENDE; s = ein((p - .62) / .14); }
+        else if (p < .84) { w = START; s = 1; }
+        else { w = START; s = 1 - ein((p - .84) / .16); }
+        const rad = (START * Math.PI) / 180;
+        const dx = Math.cos(rad) * TIEFE * s, dy = Math.sin(rad) * TIEFE * s;
+        zunge.setAttribute('transform', `rotate(${(w - START).toFixed(2)} ${C[0]} ${C[1]}) translate(${dx.toFixed(2)} ${dy.toFixed(2)})`);
+      }
+
+      // Parallaxe im Poster-Platzhalter
+      const ph = document.querySelector('.platzhalter');
+      function parallaxe() {
+        if (!ph || ruhig) return;
+        const r = ph.getBoundingClientRect();
+        ph.style.setProperty('--py', `${(r.top * -0.12).toFixed(1)}px`);
+      }
+
+      let tick = false;
+      addEventListener('scroll', () => {
+        if (tick) return; tick = true;
+        requestAnimationFrame(() => { kopf(); zungeSetzen(); parallaxe(); tick = false; });
+      }, { passive: true });
+      zungeSetzen(); parallaxe();
+
+      // Abschnitte sanft einblenden
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); }
+      }), { rootMargin: '0px 0px -8% 0px' });
+      document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+    </script>
+  </body>
+</html>
