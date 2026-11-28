@@ -17,14 +17,15 @@
   --sans: 'IBM Plex Sans', system-ui, sans-serif;
   --serif: 'IBM Plex Serif', Georgia, serif;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
-  --kopf: 64px;
+  --logo: 64px;
+  --kopf: calc(var(--logo) + 24px);
   --rand: 20px;
   --weich: cubic-bezier(.2, .7, .2, 1);
   color-scheme: light;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--kopf) + 56px); }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
 body {
   --akzent-text: color-mix(in oklab, var(--akzent) 86%, var(--tinte));
   --akzent-hauch: color-mix(in oklab, var(--akzent) 12%, var(--papier));
@@ -38,27 +39,29 @@ button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--akzent-text); outline-offset: 3px; }
 
 /* ---------- Kopf ---------- */
-.kopf {
-  position: fixed; inset: 0 0 auto 0; z-index: 30; height: var(--kopf);
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 0 var(--rand);
-  background: color-mix(in oklab, var(--papier) 78%, transparent);
-  backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2);
-  transition: transform .45s var(--weich);
+.kopf { position: fixed; inset: 0 0 auto 0; z-index: 30; height: 0; }
+/* Logo bleibt immer stehen und liegt als runde Plakette über dem Inhalt */
+.logo {
+  position: fixed; top: 12px; left: var(--rand); z-index: 31;
+  display: block; width: var(--logo); height: var(--logo); border-radius: 50%;
+  color: var(--tinte);
+  background: color-mix(in oklab, var(--papier) 86%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
-.kopf::after { content: ''; position: absolute; inset: auto 0 0 0; height: 1px; background: var(--linie); opacity: 0; transition: opacity .3s; }
-body.gescrollt .kopf::after { opacity: 1; }
-body.kopf-zu .kopf { transform: translateY(-100%); }
-.logo { display: block; width: 46px; height: 46px; color: var(--tinte); }
 .logo svg { width: 100%; height: 100%; display: block; }
+/* Nur der Menüknopf blendet beim Runterscrollen aus */
 .menue-knopf {
-  appearance: none; border: 0; background: none; cursor: pointer;
-  display: flex; align-items: center; gap: 10px; padding: 10px 0 10px 10px;
+  position: fixed; z-index: 31; right: calc(var(--rand) - 12px); top: calc(12px + var(--logo) / 2 - 22px);
+  appearance: none; border: 0; cursor: pointer; height: 44px;
+  display: flex; align-items: center; gap: 10px; padding: 0 12px;
   font: 400 14px/1 var(--mono); color: var(--tinte);
+  background: color-mix(in oklab, var(--papier) 86%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  transition: opacity .35s var(--weich), transform .45s var(--weich);
 }
+body.kopf-zu:not(.menue-offen) .menue-knopf { opacity: 0; transform: translateY(-14px); pointer-events: none; }
 .menue-knopf .icon { transition: opacity .25s, transform .35s var(--weich); }
-.menue-knopf .zu { position: absolute; right: 0; top: calc(50% - 10px); opacity: 0; transform: rotate(-45deg); }
-.menue-knopf { position: relative; }
+.menue-knopf .zu { position: absolute; right: 12px; top: calc(50% - 10px); opacity: 0; transform: rotate(-45deg); }
 body.menue-offen .menue-knopf .auf { opacity: 0; transform: rotate(45deg); }
 body.menue-offen .menue-knopf .zu { opacity: 1; transform: none; }
 .kopieren .i-ok { display: none; }
@@ -134,13 +137,12 @@ h1 {
 
 /* Untermenü */
 .unternav {
-  position: sticky; top: var(--kopf); z-index: 20; margin: 0 calc(var(--rand) * -1);
+  position: sticky; top: 0; z-index: 20; margin: 0 calc(var(--rand) * -1);
   background: color-mix(in oklab, var(--papier) 94%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   transition: top .45s var(--weich); border-bottom: 1px solid var(--linie);
 }
-body.kopf-zu .unternav { top: 0; }
-.unternav ul { list-style: none; margin: 0; padding: 0 var(--rand); display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; }
+.unternav ul { list-style: none; margin: 0; padding: 0 var(--rand) 0 calc(var(--rand) + var(--logo) + 14px); display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; }
 .unternav ul::-webkit-scrollbar { display: none; }
 .unternav a {
   display: block; white-space: nowrap; padding: 13px 0 11px; font: 400 14px/1 var(--sans);
@@ -247,18 +249,19 @@ html.js .rv.da { opacity: 1; transform: none; }
 .recht p, .recht li { font-size: 15.5px; }
 
 @media (min-width: 720px) {
-  :root { --rand: 32px; --kopf: 88px; }
-  .logo { width: 72px; height: 72px; }
+  :root { --rand: 32px; --logo: 84px; }
   .poster { margin-left: 0; margin-right: 0; }
   .stufe-jetzt { margin-left: 0; margin-right: 0; }
 }
 
 @media (min-width: 1024px) {
-  :root { --kopf: 128px; --rand: 40px; }
-  .kopf { align-items: flex-start; padding-top: 20px; }
-  .logo { width: 112px; height: 112px; }
-  .menue-knopf { margin-top: 30px; }
-  main { padding-top: calc(var(--kopf) + 8px); }
+  :root { --logo: 112px; --rand: 40px; }
+  .logo { top: 20px; }
+  .menue-knopf { top: calc(20px + var(--logo) / 2 - 22px); }
+}
+
+@media (min-width: 1024px) {
+  .unternav ul { padding-left: var(--rand); }
 }
 
 @media (prefers-reduced-motion: reduce) {

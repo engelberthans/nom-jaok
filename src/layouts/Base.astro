@@ -21,7 +21,7 @@ const base = import.meta.env.BASE_URL;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{titel ? `${titel} · Leckermäulchen Institut` : 'Leckermäulchen Institut'}</title>
     <meta name="description" content={beschreibung} />
-    <meta name="robots" content="noindex" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
     <meta name="theme-color" content="#F3ECDF" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <script is:inline>document.documentElement.classList.add('js');</script>
