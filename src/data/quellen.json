@@ -65,9 +65,9 @@
   "wofuer": "Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison"
  },
  "q14": {
-  "titel": "Claude-Richtwerte Dampfgarer",
-  "herkunft": "Allgemeinwissen, nicht mit Miele-Handbuch abgeglichen",
-  "wofuer": "Garzeiten"
+  "titel": "Eigene Richtwerte für den Dampfgarer",
+  "herkunft": "Schätzung, wo die Miele-Anleitung keinen Wert nennt",
+  "wofuer": "längere Zeiten für weichere Kinderportionen, Basmati-Reis, Vorgaren"
  },
  "q15": {
   "titel": "Claude-Richtwerte Saison NRW",
@@ -103,5 +103,10 @@
   "titel": "Forschungsinstitut für Kinderernährung / Expertenforum: Quinoa und Amaranth für Kleinkinder",
   "herkunft": "https://www.rund-ums-baby.de/experten-forum/kochen-fuer-kinder/quinoa-und-buchweizen__1225855",
   "wofuer": "Quinoa wegen Saponinen regelmäßig erst ab dem 2./3. Lebensjahr"
+ },
+ "q22": {
+  "titel": "Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080 (M.-Nr. 06 399 170)",
+  "herkunft": "https://www.manualslib.com/manual/103450/Miele-Dg-4080.html",
+  "wofuer": "Garzeiten im Dampfgarer (Tabellen „Praktische Anwendungen“, S. 31–35)"
  }
 }

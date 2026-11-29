@@ -314,6 +314,10 @@ baby:
   konsistenz_form: kleine Stücke, Kräuterquark wie bei den Eltern
   weglassen: nur sparsam salzen; Essiggurken nur ein Stückchen
 quellen:
+- id: q22
+  titel: Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080
+  url_oder_herkunft: M.-Nr. 06 399 170, S. 31–35
+  wofuer: Garzeiten im Dampfgarer
 - id: q11
   titel: Eigene Rezeptsammlung
   url_oder_herkunft: 'privat'
@@ -323,8 +327,8 @@ quellen:
   url_oder_herkunft: 'privat'
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
-  titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
-  url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude; im Miele-Handbuch prüfen'
+  titel: Eigene Richtwerte für den Dampfgarer
+  url_oder_herkunft: 'Schätzung, wo die Miele-Anleitung keinen Wert nennt'
   wofuer: Dampfgarer-Zeiten
 - id: q12
   titel: 'Eigene Ideensammlung'
@@ -354,8 +358,8 @@ kcal_pro_portion: 730
 
 ## Zubereitung ausführlich
 
-1. {{kartoffeln_festkochend}} waschen und in den gelochten Behälter legen. Dampfgarer 100 °C, 26–30 Min, kleine Kartoffeln 22–25 Min [q14].
-2. Optional {{eier}} nach 15–18 Min dazulegen, dann garen sie noch 10–12 Min mit und sind hart [q14]. Für die Kinderportion 2–3 Paprikastreifen in den letzten 8 Min mitdämpfen.
+1. {{kartoffeln_festkochend}} waschen und in den gelochten Behälter legen. Dampfgarer 100 °C, 25–28 Min [q22], kleine Kartoffeln etwas kürzer.
+2. Optional {{eier}} für die letzten 10 Min dazulegen, dann sind sie hart (8–10 Min [q22]). Für die Kinderportion 2–3 Paprikastreifen in den letzten 8 Min mitdämpfen.
 3. Inzwischen {{paprika_rot}} (Rest), {{salatgurke}} und {{essiggurken}} klein würfeln, {{petersilie}} hacken, optional {{fruehlingszwiebel}} in feine Ringe schneiden.
 4. {{speisequark}} mit {{mineralwasser}} glatt rühren. **Kinderportion abnehmen.** Dann Gemüse und Kräuter untermischen und mit {{salz}} und {{pfeffer}} abschmecken.
 5. Kartoffeln aufschneiden, Quark dazu, {{leinoel}} darüberträufeln.

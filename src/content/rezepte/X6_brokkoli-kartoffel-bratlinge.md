@@ -222,6 +222,10 @@ baby:
   konsistenz_form: wie Eltern
   weglassen: sparsam salzen
 quellen:
+- id: q22
+  titel: Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080
+  url_oder_herkunft: M.-Nr. 06 399 170, S. 31–35
+  wofuer: Garzeiten im Dampfgarer
 - id: q12
   titel: 'Eigene Ideensammlung'
   url_oder_herkunft: 'privat'
@@ -231,8 +235,8 @@ quellen:
   url_oder_herkunft: 'privat'
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
-  titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
-  url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude; im Miele-Handbuch prüfen'
+  titel: Eigene Richtwerte für den Dampfgarer
+  url_oder_herkunft: 'Schätzung, wo die Miele-Anleitung keinen Wert nennt'
   wofuer: Dampfgarer-Zeiten
 - id: q1
   titel: 'Verbraucherzentrale: Welches Gemüse hat im Mai Saison?'
@@ -262,7 +266,7 @@ kcal_pro_portion: 719
 
 ## Zubereitung ausführlich
 
-1. {{kartoffeln_mehlig}} schälen, vierteln, Dampfgarer 100 °C 18–20 Min; {{brokkoli}} in kleinen Röschen die letzten 6 Min dazu [q14].
+1. {{kartoffeln_mehlig}} schälen, vierteln, Dampfgarer 100 °C 18–20 Min; {{brokkoli}} in kleinen Röschen die letzten 4–6 Min dazu [q22].
 2. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
 3. Kartoffeln und Brokkoli grob stampfen, etwas abkühlen lassen. {{eier}}, {{haferflocken}}, {{muskat}} und {{pfeffer}} untermischen.
 4. **Kinderportion abnehmen:** 2–3 kleine Bratlinge formen.

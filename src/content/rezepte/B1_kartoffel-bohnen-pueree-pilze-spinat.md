@@ -246,6 +246,10 @@ baby:
   konsistenz_form: wie Eltern
   weglassen: Spinat-Reste nicht wiederholt aufwärmen
 quellen:
+- id: q22
+  titel: Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080
+  url_oder_herkunft: M.-Nr. 06 399 170, S. 31–35
+  wofuer: Garzeiten im Dampfgarer
 - id: q12
   titel: 'Eigene Ideensammlung'
   url_oder_herkunft: 'privat'
@@ -255,8 +259,8 @@ quellen:
   url_oder_herkunft: 'privat'
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
-  titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
-  url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude; im Miele-Handbuch prüfen'
+  titel: Eigene Richtwerte für den Dampfgarer
+  url_oder_herkunft: 'Schätzung, wo die Miele-Anleitung keinen Wert nennt'
   wofuer: Dampfgarer-Zeiten
 - id: q2
   titel: 'HUK: Saisonkalender Obst und Gemüse'
@@ -282,7 +286,7 @@ kcal_pro_portion: 682
 
 ## Zubereitung ausführlich
 
-1. {{kartoffeln_mehlig}} schälen und vierteln. Dampfgarer 100 °C, 18–20 Min [q14]. Abgespülte {{weisse_bohnen}} in den letzten 5 Min mit in den Behälter geben.
+1. {{kartoffeln_mehlig}} schälen und vierteln. Dampfgarer 100 °C, 18–20 Min; halbiert 20–25 Min [q22]. Abgespülte {{weisse_bohnen}} in den letzten 5 Min mit in den Behälter geben.
 2. {{champignons}} in Scheiben schneiden, {{zwiebel}} und {{knoblauch}} fein würfeln.
 3. {{rapsoel}} in der Pfanne stark erhitzen, Pilze 6–8 Min braun braten (wenig rühren). Zwiebel und Knoblauch 2 Min mitbraten. {{babyspinat}} 1–2 Min zusammenfallen lassen. **Kinderportion abnehmen**, dann mit etwas Salz (von insgesamt {{salz}}) und {{pfeffer}} würzen.
 4. Kartoffeln und Bohnen mit warmer {{milch}}, {{butter}} und {{muskat}} stampfen. **Kinderportion abnehmen**, dann restliches Salz unterrühren. Mit gehackter {{petersilie}} servieren.

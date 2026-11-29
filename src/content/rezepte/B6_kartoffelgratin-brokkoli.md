@@ -137,7 +137,7 @@ zutaten:
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
 saison:
   jan-feb:
-    text: 'Brokkoli-Alternative: Rosenkohl (Dampfgarer 10–12 Min, fürs für Kinder halbiert 14 Min) oder Feldsalat.'
+    text: 'Brokkoli-Alternative: Rosenkohl (Dampfgarer 12–14 Min, für Kinder halbiert und etwas länger) oder Feldsalat.'
     zutaten:
     - name: rosenkohl
       anzeige: Rosenkohl
@@ -165,7 +165,7 @@ saison:
       ersetzt: brokkoli
     brokkoli_alternative: true
   mai-jun:
-    text: Brokkoli oder grüner Spargel (Dampfgarer 7 Min).
+    text: Brokkoli (Dampfgarer 4–6 Min) oder grüner Spargel (ca. 7 Min).
     zutaten:
     - name: spargel_gruen
       anzeige: grüner Spargel
@@ -237,6 +237,10 @@ baby:
   konsistenz_form: wie Eltern
   weglassen: sparsam salzen
 quellen:
+- id: q22
+  titel: Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080
+  url_oder_herkunft: M.-Nr. 06 399 170, S. 31–35
+  wofuer: Garzeiten im Dampfgarer
 - id: q11
   titel: Eigene Rezeptsammlung
   url_oder_herkunft: privat
@@ -246,8 +250,8 @@ quellen:
   url_oder_herkunft: privat
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
-  titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
-  url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude; im Miele-Handbuch prüfen'
+  titel: Eigene Richtwerte für den Dampfgarer
+  url_oder_herkunft: 'Schätzung, wo die Miele-Anleitung keinen Wert nennt'
   wofuer: Dampfgarer-Zeiten Brokkoli, Rosenkohl, Spargel, Vorgaren der Scheiben
 - id: q1
   titel: 'Verbraucherzentrale: Welches Gemüse hat im Mai Saison?'
@@ -283,7 +287,7 @@ kcal_pro_portion: 795
 4. Kartoffeln dünn einschichten. **Jede Lage auf ¾ der Fläche mit {{salz}} bestreuen**, ein Viertel bleibt ungesalzen (Kinder-Ecke, mit Zahnstocher markieren).
 5. Milch-Sahne darübergießen, sodass die Kartoffeln nicht ganz bedeckt sind. Restliche Butter als Flöckchen darauf.
 6. Ca. 50 Min backen, bis die Oberfläche goldbraun ist und ein Messer leicht durchgeht [q11].
-7. {{brokkoli}} in Röschen im Dampfgarer 100 °C garen: Erwachsene 3–4 Min, Röschen für Kinder 7–8 Min [q14].
+7. {{brokkoli}} in Röschen im Dampfgarer 100 °C garen: Erwachsene 4–6 Min [q22], Röschen für Kinder 7–8 Min [q14].
 
 8. Während das Gratin backt: {{gruener_salat}} waschen und zupfen. Saft der {{zitrone}}, {{olivenoel}}, {{senf}} und etwas Pfeffer verrühren, erst kurz vor dem Essen untermischen. Für die Kinderportion ein paar große Blätter ohne Soße zum Greifen.
 
@@ -291,7 +295,7 @@ kcal_pro_portion: 795
 
 ## Brokkoli-Alternative (Dezember–April)
 
-Brokkoli frisch nur Mai bis November [q1]. Dezember–März: Rosenkohl [q2] (Dampfgarer 10–12 Min, für Kinder halbiert 14 Min) oder Feldsalat. April: junger Spinat.
+Brokkoli frisch nur Mai bis November [q1]. Dezember–März: Rosenkohl [q2] (Dampfgarer 12–14 Min [q22], für Kinder halbiert und etwas länger) oder Feldsalat. April: junger Spinat.
 
 ## Nährstoffe
 

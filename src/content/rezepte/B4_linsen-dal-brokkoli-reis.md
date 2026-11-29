@@ -297,6 +297,10 @@ baby:
   konsistenz_form: wie Eltern
   weglassen: Schärfe
 quellen:
+- id: q22
+  titel: Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080
+  url_oder_herkunft: M.-Nr. 06 399 170, S. 31–35
+  wofuer: Garzeiten im Dampfgarer
 - id: q12
   titel: 'Eigene Ideensammlung'
   url_oder_herkunft: 'privat'
@@ -306,8 +310,8 @@ quellen:
   url_oder_herkunft: 'privat'
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
-  titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
-  url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude; im Miele-Handbuch prüfen'
+  titel: Eigene Richtwerte für den Dampfgarer
+  url_oder_herkunft: 'Schätzung, wo die Miele-Anleitung keinen Wert nennt'
   wofuer: Dampfgarer-Zeiten Reis und Brokkoli
 - id: q1
   titel: 'Verbraucherzentrale: Welches Gemüse hat im Mai Saison?'
@@ -337,10 +341,10 @@ kcal_pro_portion: 716
 
 ## Zubereitung ausführlich
 
-1. {{basmatireis}} mit der 1,5-fachen Menge Wasser (von insgesamt {{wasser}}) in den ungelochten Behälter. Dampfgarer 100 °C, 15 Min [q14].
+1. {{basmatireis}} mit der 1,5-fachen Menge Wasser (von insgesamt {{wasser}}) in den ungelochten Behälter. Dampfgarer 100 °C: Basmati ca. 15 Min [q14], Parboiled-Reis 20 Min [q22].
 2. {{zwiebel}}, {{knoblauch}} und {{ingwer}} fein hacken, in {{rapsoel}} 3 Min anschwitzen. {{kreuzkuemmel}}, {{kurkuma}} und {{garam_masala}} 1 Min mitrösten.
 3. {{rote_linsen}} abspülen, mit {{tomaten_gehackt}}, {{kokosmilch}} und dem restlichen Wasser aufkochen, offen 15–18 Min köcheln, öfter rühren, bis das Dal sämig ist.
-4. {{brokkoli}} in Röschen in den gelochten Behälter legen und in den letzten 7–8 Min mit dem Reis dämpfen [q14].
+4. {{brokkoli}} in Röschen in den gelochten Behälter legen und mit dem Reis dämpfen: 4–6 Min [q22], Röschen für die Kinderportion 7–8 Min [q14].
 5. **Kinderportion abnehmen.** Dann mit {{salz}} und Saft von {{limette}} abschmecken, mit {{koriandergruen}} bestreuen.
 
 ## Brokkoli-Alternative (Dezember–April)

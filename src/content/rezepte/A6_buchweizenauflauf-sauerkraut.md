@@ -275,6 +275,10 @@ baby:
   konsistenz_form: wie Eltern
   weglassen: Sauerkraut in kleinen Mengen
 quellen:
+- id: q22
+  titel: Miele Gebrauchs- und Montageanweisung Dampfgarer DG 4070/DG 4080
+  url_oder_herkunft: M.-Nr. 06 399 170, S. 31–35
+  wofuer: Garzeiten im Dampfgarer
 - id: q11
   titel: Eigene Rezeptsammlung
   url_oder_herkunft: 'privat'
@@ -288,8 +292,8 @@ quellen:
   url_oder_herkunft: 'privat'
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
-  titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
-  url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude; im Miele-Handbuch prüfen'
+  titel: Eigene Richtwerte für den Dampfgarer
+  url_oder_herkunft: 'Schätzung, wo die Miele-Anleitung keinen Wert nennt'
   wofuer: Dampfgarer-Zeit Möhrensticks
 - id: q15
   titel: Claude-Richtwerte Saisonzeiten NRW (über q1/q2 hinaus nicht einzeln geprüft)
@@ -316,7 +320,7 @@ kcal_pro_portion: 731
 3. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
 4. **Kinderportion abnehmen**, dann {{gemuesebruehpulver}} unter den Rest rühren.
 5. Form mit etwas Butter (von insgesamt {{butter}}) fetten. 1. Lage {{sauerkraut}} (abgetropft), darauf Butterflöckchen. 2. Lage Buchweizen. Obenauf {{kaese_gerieben}} und restliche Butterflöckchen [q11].
-6. 25–30 Min backen, bis die Oberfläche braun ist. Inzwischen {{gruener_salat}} anmachen und {{moehren}} als Sticks im Dampfgarer 10–12 Min weich garen [q14].
+6. 25–30 Min backen, bis die Oberfläche braun ist. Inzwischen {{gruener_salat}} anmachen und {{moehren}} als Sticks im Dampfgarer garen: 6–8 Min [q22], für die Kinderportion weicher 10–12 Min [q14].
 
 ## Nährstoffe
 
