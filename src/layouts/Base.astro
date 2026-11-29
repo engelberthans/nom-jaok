@@ -13,6 +13,8 @@ const gruppen = [
 ];
 let i = 0;
 const base = import.meta.env.BASE_URL;
+// Jahr der letzten Aktualisierung = Jahr des letzten Builds
+const jahr = new Date().toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', year: 'numeric' });
 ---
 <!doctype html>
 <html lang="de">
@@ -59,7 +61,7 @@ const base = import.meta.env.BASE_URL;
     <main><slot /></main>
 
     <footer class="fuss">
-      <span>Leckermäulchen Institut</span>
+      <span>Leckermäulchen Institut · Geschmacks- &amp; Forschungsstand {jahr}</span>
       <nav><a href={`${base}impressum/`}>Impressum</a><a href={`${base}datenschutz/`}>Datenschutz</a></nav>
     </footer>
 
