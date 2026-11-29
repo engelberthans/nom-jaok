@@ -171,6 +171,8 @@ h3 { font: 500 13px/1.3 var(--mono); color: var(--leise); margin: 22px 0 6px; le
 .zutaten .menge { font: 400 15px/1.5 var(--mono); }
 .zutaten .opt { color: var(--leise); font-size: 14px; }
 .zutaten li.weg { display: none; }
+.zutaten li.ersetzt { color: var(--leise); }
+.zutaten li.ersetzt .name { text-decoration: line-through; text-decoration-color: var(--linie); }
 .kopieren {
   appearance: none; background: none; border: 1px solid var(--linie); cursor: pointer;
   font: 400 13px/1 var(--mono); padding: 9px 12px; display: inline-flex; align-items: center; gap: 8px;

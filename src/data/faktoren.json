@@ -634,5 +634,23 @@
   "co2_basis": "vernachlässigt",
   "mi": 0,
   "mi_basis": "vernachlässigt"
+ },
+ "raeuchertofu": {
+  "co2": 1.0,
+  "co2_basis": "~ Tofu",
+  "mi": 2.42,
+  "mi_basis": "~ Soja × 0,4"
+ },
+ "polenta": {
+  "co2": 0.7,
+  "co2_basis": "~ Nudeln (Getreideerzeugnis)",
+  "mi": 3.85,
+  "mi_basis": "~ Körnermais"
+ },
+ "wasser_polenta": {
+  "co2": 0.0,
+  "co2_basis": "Leitungswasser",
+  "mi": 0,
+  "mi_basis": "vernachlässigt"
  }
 }

@@ -331,4 +331,4 @@ Sonnenblumenkerne liefern Eisen, Zink, Vitamin E und Eiweiß; mit Gemüse und Vo
 
 ## Entscheidungen
 
-- Die Soße wird cremig püriert, damit sie sich klar von der Linsenbolognese (Di, Woche A) unterscheidet und auch kindgerecht ohne ganze Kerne funktioniert [q13].
+- Die Soße wird cremig püriert, damit sie sich klar von der „Fleischsoße“ (Di, Woche A) unterscheidet und auch kindgerecht ohne ganze Kerne funktioniert [q13].

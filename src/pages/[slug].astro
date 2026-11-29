@@ -134,7 +134,7 @@ const abschnitte = [
         return (
           <div class="stufe" data-stufe={s.id} data-anteil={s.anteil}>
             <div class="stufe-jetzt" hidden={s.id !== std.stufe.id}>
-              <p class="label">jetzt: {s.label} · ca. {Math.round(s.anteil * 100)} % einer Erwachsenenportion</p>
+              <p class="label">{s.label} · ca. {Math.round(s.anteil * 100)} % einer Erwachsenenportion</p>
               <dl class="kind">{inhalt.map(([dt, dd]) => <><dt>{dt}</dt><dd>{dd}</dd></>)}</dl>
             </div>
             <details class="stufe-alt" hidden={s.id === std.stufe.id}>

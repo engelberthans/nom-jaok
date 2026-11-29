@@ -1,15 +1,15 @@
 ---
-id: A2
-name: Linsenbolognese mit Vollkornnudeln
+id: A4
+name: Linsenbolognese mit Polenta
 woche: A
-wochentag: Dienstag
-typ: Nudeln
+wochentag: Donnerstag
+typ: Ragout mit Polenta
 portionen_basis: 2
 zeit_aktiv_min: 15
 zeit_gesamt_min: 30
 geraete:
 - Topf (Soße)
-- Topf (Nudeln)
+- Topf (Polenta)
 - Zerkleinerer (optional)
 zutaten:
 - name: zwiebel
@@ -136,15 +136,43 @@ zutaten:
   kcal_pro_100g: 90
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
   optional: true
-- name: vollkornnudeln
-  anzeige: Vollkornnudeln (Fusilli oder Penne)
-  menge: 210
+- name: polenta
+  anzeige: Polenta (Maisgrieß)
+  menge: 160
   einheit: g
-  gewicht_g: 210
+  gewicht_g: 160
   gruppe: einkaufen
   laden: dm
-  kcal_pro_100g: 345
+  kcal_pro_100g: 350
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: wasser_polenta
+  anzeige: Wasser für die Polenta
+  menge: 640
+  einheit: ml
+  gewicht_g: 640
+  gruppe: grundzutat
+  laden: vorrat
+  kcal_pro_100g: 0
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: olivenoel
+  anzeige: Olivenöl
+  menge: 1
+  einheit: EL
+  gewicht_g: 10
+  gruppe: grundzutat
+  laden: vorrat
+  kcal_pro_100g: 884
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: salz
+  anzeige: Salz
+  menge: 0.5
+  einheit: TL
+  gewicht_g: 3
+  gruppe: grundzutat
+  laden: vorrat
+  kcal_pro_100g: 0
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+  notiz: erst nach dem Abzweigen
 - name: walnuesse
   anzeige: Walnüsse
   menge: 20
@@ -283,14 +311,14 @@ saison:
       kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
 baby:
 - alter_monate: 6–8
-  was_abzweigen: 2–3 EL Soße und weiche Nudeln
+  was_abzweigen: 2–3 EL Soße und Polenta
   wann: vor Brühpulver, Salz und Balsamico
-  konsistenz_form: Soße grob zerdrückt, mit 1 TL Rapsöl; große Nudeln (Fusilli/Penne) 2 Min länger gekocht, in der Soße gewälzt
+  konsistenz_form: Polenta etwas fester abnehmen, fingerdick auf einen Teller streichen, kurz abkühlen lassen und in Sticks schneiden; Soße grob zerdrückt zum Dippen, mit 1 TL Rapsöl
   weglassen: Brühpulver, Salz, ganze Walnüsse (nur fein gemahlen)
 - alter_monate: 9–12
   was_abzweigen: Soße und Nudeln
   wann: vor Brühpulver und Salz
-  konsistenz_form: Soße stückiger, Nudeln normal weich
+  konsistenz_form: Soße stückiger, Polenta als Sticks oder weich vom Löffel
   weglassen: Brühpulver, Salz
 - alter_monate: 12+
   was_abzweigen: Familienportion
@@ -299,12 +327,12 @@ baby:
   weglassen: sparsam mit Brühpulver
 quellen:
 - id: q12
-  titel: 'Eigene Ideensammlung'
-  url_oder_herkunft: 'privat'
+  titel: Eigene Ideensammlung
+  url_oder_herkunft: privat
   wofuer: Idee für das Gericht
 - id: q13
   titel: Eigene Planung
-  url_oder_herkunft: 'privat'
+  url_oder_herkunft: privat
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q15
   titel: Claude-Richtwerte Saisonzeiten NRW (über q1/q2 hinaus nicht einzeln geprüft)
@@ -314,14 +342,14 @@ quellen:
   titel: 'Max Rubner-Institut: Bundeslebensmittelschlüssel (BLS), seit 12/2025 kostenfrei'
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
-kcal_pro_portion: 727
+kcal_pro_portion: 689
 ---
 
 ## Zubereitung kurz
 
 1. Gemüse fein würfeln (Zerkleinerer) und anschwitzen, Tomatenmark mitrösten.
 2. Linsen, Tomaten und Wasser dazu, 15 Min köcheln.
-3. Parallel Nudeln kochen.
+3. Parallel Polenta einrühren und quellen lassen.
 4. Kinderportion abnehmen, dann abschmecken.
 
 ## Zubereitung ausführlich
@@ -329,12 +357,12 @@ kcal_pro_portion: 727
 1. {{zwiebel}}, {{knoblauch}}, {{moehren}} und optional {{staudensellerie}} fein würfeln, am schnellsten im Zerkleinerer mit 3–4 kurzen Impulsen.
 2. {{rapsoel}} im Topf erhitzen, Gemüse 5 Min bei mittlerer Hitze anschwitzen. {{tomatenmark}} 1 Min mitrösten.
 3. {{rote_linsen}} kurz abspülen, mit {{tomaten_gehackt}}, {{wasser}} und {{oregano}} dazugeben und aufkochen. Offen bei kleiner bis mittlerer Hitze 15 Min köcheln, ab und zu rühren, bis die Linsen zerfallen. Bei Bedarf Wasser nachgießen.
-4. Parallel {{vollkornnudeln}} nach Packungsangabe kochen, die Kinderportion 2 Min länger.
-5. **Kinderportion abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, optional {{balsamico}} und fein gemahlene {{walnuesse}} einrühren.
+4. Parallel {{wasser_polenta}} aufkochen, {{polenta}} unter Rühren einrieseln lassen und bei kleiner Hitze 5–10 Min quellen lassen (Packungsangabe), dabei ab und zu rühren.
+5. **Kinderportion von Soße und Polenta abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, optional {{balsamico}} und fein gemahlene {{walnuesse}} in die Soße rühren, {{olivenoel}} und {{salz}} in die Polenta.
 
 ## Nährstoffe
 
-Rote Linsen liefern Eisen, Eiweiß und Zink; die Tomate bringt Vitamin C für die Eisenaufnahme. Walnüsse liefern Omega-3.
+Rote Linsen liefern Eisen, Eiweiß und Zink; die Tomate bringt Vitamin C für die Eisenaufnahme. Walnüsse liefern Omega-3. Polenta ist glutenfrei und bringt Abwechslung zu Nudeln und Reis.
 
 ## Tipp
 
@@ -342,5 +370,6 @@ Reste halten 2–3 Tage im Kühlschrank und lassen sich einfrieren. Für die Kin
 
 ## Entscheidungen
 
+- Polenta statt Nudeln, weil es dienstags in Woche A schon Nudeln gibt; Maisgrieß aus dem Vorrat ist in 10 Min fertig und als Sticks gut greifbar [q13].
 - Linsenbolognese statt Chili sin Carne: deckt dieselbe Lücke (Hülsenfrüchte, Eisen) [q13].
 - Zerkleinerer statt Messer: spart Zeit, damit die 30 Minuten aktive Küchenzeit halten [q13].

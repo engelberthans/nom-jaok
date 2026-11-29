@@ -1,6 +1,6 @@
 ---
 id: B6
-name: Kartoffelgratin pur, mit Brokkoli
+name: Kartoffelgratin pur, mit Brokkoli und grünem Salat
 woche: B
 wochentag: Samstag
 typ: Auflauf
@@ -96,6 +96,44 @@ zutaten:
   gruppe: einkaufen
   laden: lidl
   kcal_pro_100g: 34
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: gruener_salat
+  anzeige: Kopfsalat oder anderer grüner Salat
+  anzeige_plural: Kopfsalate
+  menge: 0.5
+  einheit: Stück
+  gewicht_g: 150
+  gruppe: einkaufen
+  laden: lidl
+  kcal_pro_100g: 15
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: olivenoel
+  anzeige: Olivenöl
+  menge: 1
+  einheit: EL
+  gewicht_g: 10
+  gruppe: grundzutat
+  laden: vorrat
+  kcal_pro_100g: 884
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: zitrone
+  anzeige: Zitrone
+  anzeige_plural: Zitronen
+  menge: 0.5
+  einheit: Stück
+  gewicht_g: 40
+  gruppe: einkaufen
+  laden: lidl
+  kcal_pro_100g: 35
+  kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
+- name: senf
+  anzeige: Senf
+  menge: 0.5
+  einheit: TL
+  gewicht_g: 3
+  gruppe: grundzutat
+  laden: vorrat
+  kcal_pro_100g: 90
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
 saison:
   jan-feb:
@@ -201,11 +239,11 @@ baby:
 quellen:
 - id: q11
   titel: Eigene Rezeptsammlung
-  url_oder_herkunft: 'privat'
+  url_oder_herkunft: privat
   wofuer: Grundrezept
 - id: q13
   titel: Eigene Planung
-  url_oder_herkunft: 'privat'
+  url_oder_herkunft: privat
   wofuer: 'Rahmen des Plans: Zeit, Abwasch, Kinderportion, Saison'
 - id: q14
   titel: Claude-Richtwerte Dampfgarer/Garzeiten (nicht mit dem Miele-Handbuch abgeglichen)
@@ -227,7 +265,7 @@ quellen:
   titel: 'Max Rubner-Institut: Bundeslebensmittelschlüssel (BLS), seit 12/2025 kostenfrei'
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
-kcal_pro_portion: 731
+kcal_pro_portion: 795
 ---
 
 ## Zubereitung kurz
@@ -235,7 +273,7 @@ kcal_pro_portion: 731
 1. Kartoffeln hobeln, in ungesalzener Milch-Sahne wenden.
 2. In die gebutterte Form schichten, ¾ jeder Lage salzen.
 3. Bei 180 °C ca. 50 Min backen.
-4. Brokkoli am Ende im Dampfgarer garen.
+4. Brokkoli am Ende im Dampfgarer garen, dazu ein grüner Salat.
 
 ## Zubereitung ausführlich
 
@@ -246,6 +284,8 @@ kcal_pro_portion: 731
 5. Milch-Sahne darübergießen, sodass die Kartoffeln nicht ganz bedeckt sind. Restliche Butter als Flöckchen darauf.
 6. Ca. 50 Min backen, bis die Oberfläche goldbraun ist und ein Messer leicht durchgeht [q11].
 7. {{brokkoli}} in Röschen im Dampfgarer 100 °C garen: Erwachsene 3–4 Min, Röschen für Kinder 7–8 Min [q14].
+
+8. Während das Gratin backt: {{gruener_salat}} waschen und zupfen. Saft der {{zitrone}}, {{olivenoel}}, {{senf}} und etwas Pfeffer verrühren, erst kurz vor dem Essen untermischen. Für die Kinderportion ein paar große Blätter ohne Soße zum Greifen.
 
 **Abkürzung:** Kartoffelscheiben 8 Min im Dampfgarer vorgaren, dann bei 200 °C (180 °C Umluft) 20–25 Min überbacken [q14].
 
@@ -260,5 +300,5 @@ Milch und Sahne liefern Calcium, Brokkoli Vitamin C und Folat. Bewusst eiweißä
 ## Entscheidungen
 
 - Gratin bleibt wie im Original (50 Min Ofen), weil nur die aktive Zeit zählt [q13].
-- Gemüse als Beilage, das Gratin bleibt pur [q13].
+- Gemüse und grüner Salat als Beilage, das Gratin bleibt pur [q13].
 - Salz-Ecke statt Salz in der Milch, für eine kindgerechte Variante [q13].
