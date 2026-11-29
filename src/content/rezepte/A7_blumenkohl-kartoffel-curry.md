@@ -336,6 +336,10 @@ Blumenkohl gibt es in NRW etwa von Mai bis November frisch (Annahme analog zu Br
 
 Kichererbsen liefern Eiweiß, Eisen und Zink, Blumenkohl Vitamin C, Spinat Folat. Kokosmilch bringt Fett und macht satt.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 4–5 Min (wie Eintopf) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Blumenkohl bekommt dieselbe Regel wie Brokkoli (immer eingeplant, Alternative außerhalb der Saison), weil die Saison ähnlich ist [q13].

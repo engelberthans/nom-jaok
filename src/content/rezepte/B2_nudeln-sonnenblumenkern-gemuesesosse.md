@@ -329,6 +329,10 @@ kcal_pro_portion: 742
 
 Sonnenblumenkerne liefern Eisen, Zink, Vitamin E und Eiweiß; mit Gemüse und Vollkornnudeln viele Ballaststoffe.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min (wie Nudeln, Reis und Soße) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Die Soße wird cremig püriert, damit sie sich klar von der „Fleischsoße“ (Di, Woche A) unterscheidet und auch kindgerecht ohne ganze Kerne funktioniert [q13].

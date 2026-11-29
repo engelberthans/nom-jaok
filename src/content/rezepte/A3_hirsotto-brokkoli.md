@@ -354,6 +354,10 @@ Brokkoli gibt es in Deutschland frisch von Mai bis November [q1]. Dezember–Feb
 
 Hirse liefert Eisen und Magnesium, Brokkoli Vitamin C und Calcium – gut für die Eisenaufnahme.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min (wie Nudeln, Reis und Soße) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Hirsotto und Hirse-Gemüse-Pfanne sind ein Gericht mit Varianten, weil sonst dreimal Hirse im Plan gestanden hätte [q13].

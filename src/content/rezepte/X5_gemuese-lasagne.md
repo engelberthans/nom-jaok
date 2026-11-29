@@ -311,6 +311,10 @@ kcal_pro_portion: 750
 
 Ricotta und Käse liefern Calcium und Eiweiß, Gemüse und Tomate Vitamin C.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Ersatzgericht [q12]; bisher nicht gekocht, Mengen und Zeiten sind Vorschläge.

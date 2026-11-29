@@ -322,6 +322,8 @@ Räuchertofu liefert Eiweiß, Eisen und Calcium; Tomaten und Paprika bringen Vit
 
 Der Tofu wird am besten, wenn er in Ruhe braten darf und nicht ständig gerührt wird. Reste halten 2–3 Tage im Kühlschrank.
 
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min (wie Nudeln, Reis und Soße) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Die „Fleischsoße“ ist der Nudeltag in Woche A; die Linsenbolognese wandert dafür mit Bulgur auf Donnerstag [q13].

@@ -369,6 +369,8 @@ kcal_pro_portion: 738
 
 Übriges Bohnenmus aus A5 passt gut dazu.
 
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min, Gemüse 2 Min [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Nährstoffe
 
 Quark liefert Eiweiß und Calcium, Leinöl Omega-3, Kürbiskerne Eisen und Zink, Rosenkohl und Paprika Vitamin C.

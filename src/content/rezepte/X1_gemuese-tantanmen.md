@@ -358,6 +358,8 @@ kcal_pro_portion: 770
 
 Mehr Erdnuss: mehr Erdnussmus. Mehr Umami: mehr Miso. Sättigender: Tofuwürfel mit den Pilzen anbraten [q16].
 
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 4–5 Min (wie Eintopf) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Nährstoffe
 
 Edamame, Sojamilch, Erdnussmus und Tahini liefern Eiweiß, Eisen und Zink; Pak Choi und Spinat Calcium und Vitamin C.

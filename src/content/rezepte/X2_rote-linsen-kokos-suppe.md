@@ -277,6 +277,10 @@ kcal_pro_portion: 732
 
 Rote Linsen liefern Eisen und Eiweiß; Tomate bringt Vitamin C.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 4–5 Min (wie Eintopf) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Ersatzgericht [q12]; bisher nicht gekocht, Mengen und Zeiten sind Vorschläge.

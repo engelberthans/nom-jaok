@@ -249,6 +249,10 @@ kcal_pro_portion: 765
 
 Ricotta liefert Calcium und Eiweiß, Spinat Folat und Eisen; mit weißen Bohnen mehr Eisen.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min (wie Nudeln, Reis und Soße) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Ersatzgericht [q12]; bisher nicht gekocht, Mengen und Zeiten sind Vorschläge.

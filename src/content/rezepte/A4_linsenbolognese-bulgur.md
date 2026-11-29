@@ -366,7 +366,9 @@ Rote Linsen liefern Eisen, Eiweiß und Zink; die Tomate bringt Vitamin C für di
 
 ## Tipp
 
-Reste halten 2–3 Tage im Kühlschrank und lassen sich einfrieren. Für die Kinderportion gut durcherhitzen.
+Reste halten 2–3 Tage im Kühlschrank und lassen sich einfrieren.
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min (wie Nudeln, Reis und Soße) [q22]. Für die Kinderportion gut durcherhitzen.
 
 ## Entscheidungen
 

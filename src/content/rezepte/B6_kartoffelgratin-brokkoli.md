@@ -301,6 +301,10 @@ Brokkoli frisch nur Mai bis November [q1]. Dezember–März: Rosenkohl [q2] (Dam
 
 Milch und Sahne liefern Calcium, Brokkoli Vitamin C und Folat. Bewusst eiweißärmerer Genusstag; die anderen Tage gleichen das aus.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Gratin bleibt wie im Original (50 Min Ofen), weil nur die aktive Zeit zählt [q13].

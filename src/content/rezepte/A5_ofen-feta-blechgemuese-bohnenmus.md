@@ -375,6 +375,10 @@ kcal_pro_portion: 710
 
 Bohnen und Kichererbsen liefern Eisen, Zink und Eiweiß, Feta Calcium. Rote Bete bringt Folat, Rosenkohl und Paprika Vitamin C.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 2–3 Min, Gemüse 2 Min [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Freitag ist Blechtag: ein Blech plus Mixbecher, minimaler Abwasch [q13].

@@ -291,6 +291,10 @@ kcal_pro_portion: 759
 
 Schwarze Bohnen liefern Eiweiß und Eisen, Süßkartoffel Beta-Carotin, Avocado gesunde Fette.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Ersatzgericht [q12]; bisher nicht gekocht, Mengen und Zeiten sind Vorschläge.

@@ -355,6 +355,10 @@ Brokkoli frisch nur Mai bis November [q1]. Dezember–Februar: Grünkohl [q2] od
 
 Rote Linsen liefern Eisen, Zink und Eiweiß; Tomate und Brokkoli bringen Vitamin C für die Eisenaufnahme.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 4–5 Min (wie Eintopf) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Eine ganze Dose Kokosmilch statt einer halben, damit keine Reste übrig bleiben; dafür weniger Wasser [q13].

@@ -323,6 +323,10 @@ Brokkoli frisch nur Mai bis November [q1]. Dezember–Februar: Grünkohl, fein g
 
 Eier liefern Eiweiß, B12, Eisen und Cholin; Brokkoli bringt Vitamin C und Calcium.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Frittata mit Brot statt Kartoffeln, weil Woche B sonst zu viele Kartoffeltage hätte [q13].

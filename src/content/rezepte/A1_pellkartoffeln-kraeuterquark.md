@@ -368,6 +368,10 @@ kcal_pro_portion: 730
 
 Eiweiß und Calcium aus dem Quark, Omega-3 aus dem Leinöl, Vitamin C aus Paprika und Petersilie. Mit Ei kommt B12 dazu.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Montag ist Kartoffeltag; das Quark-Gericht kommt zweimal in zwei Wochen vor (A1 mit Pellkartoffeln, B5 mit Ofengemüse) [q13].

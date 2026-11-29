@@ -312,6 +312,8 @@ Hirse liefert Eisen und Magnesium, Ei und Quark Eiweiß und B12, Möhren Beta-Ca
 
 Reste schmecken kalt am nächsten Tag; Kinder-Muffins lassen sich einfrieren.
 
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Förmchen-Trick: Die ungesalzene Masse kommt vor dem Salzen in Muffinmulden – so entsteht ohne Extra-Kochgeschirr fertiges Fingerfood [q13].

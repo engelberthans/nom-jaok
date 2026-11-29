@@ -295,6 +295,10 @@ kcal_pro_portion: 682
 
 Die weißen Bohnen machen das Püree zur Eiweiß- und Eisenquelle. Spinat bringt Folat und Eisen, Pilze B-Vitamine.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Bohnen ins Püree statt Spiegelei: weniger Abwasch, mehr Eisen [q13].

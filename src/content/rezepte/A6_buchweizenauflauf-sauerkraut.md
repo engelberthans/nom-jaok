@@ -326,6 +326,10 @@ kcal_pro_portion: 731
 
 Buchweizen liefert Eisen, Magnesium und Eiweiß. Sauerkraut liefert Vitamin C (hilft bei der Eisenaufnahme), Käse Calcium.
 
+## Tipp
+
+Reste im Dampfgarer aufwärmen: auf einen Teller geben, mit einem tiefen Teller abdecken, Betriebsart „Erhitzen“, 3–4 Min (wie Kartoffeln und Aufläufe) [q22]. Für die Kinderportion gut durcherhitzen.
+
 ## Entscheidungen
 
 - Buchweizen-Wasser 1:3 wie im Original, weil der Buchweizen danach noch im Ofen gart und saftig bleiben soll [q13].
