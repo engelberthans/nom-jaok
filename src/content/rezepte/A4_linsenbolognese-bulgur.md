@@ -1,15 +1,15 @@
 ---
 id: A4
-name: Linsenbolognese mit Polenta
+name: Linsenbolognese mit Bulgur
 woche: A
 wochentag: Donnerstag
-typ: Ragout mit Polenta
+typ: Ragout mit Bulgur
 portionen_basis: 2
 zeit_aktiv_min: 15
 zeit_gesamt_min: 30
 geraete:
 - Topf (Soße)
-- Topf (Polenta)
+- Topf (Bulgur)
 - Zerkleinerer (optional)
 zutaten:
 - name: zwiebel
@@ -136,20 +136,20 @@ zutaten:
   kcal_pro_100g: 90
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
   optional: true
-- name: polenta
-  anzeige: Polenta (Maisgrieß)
+- name: bulgur
+  anzeige: Bulgur (Vollkorn)
   menge: 160
   einheit: g
   gewicht_g: 160
   gruppe: einkaufen
   laden: dm
-  kcal_pro_100g: 350
+  kcal_pro_100g: 340
   kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
-- name: wasser_polenta
-  anzeige: Wasser für die Polenta
-  menge: 640
+- name: wasser_bulgur
+  anzeige: Wasser für den Bulgur
+  menge: 320
   einheit: ml
-  gewicht_g: 640
+  gewicht_g: 320
   gruppe: grundzutat
   laden: vorrat
   kcal_pro_100g: 0
@@ -311,14 +311,14 @@ saison:
       kcal_quelle: Schätzwert, orientiert an typischen BLS-Werten [q10]; nicht einzeln abgeglichen
 baby:
 - alter_monate: 6–8
-  was_abzweigen: 2–3 EL Soße und Polenta
+  was_abzweigen: 2–3 EL Soße und Bulgur
   wann: vor Brühpulver, Salz und Balsamico
-  konsistenz_form: Polenta etwas fester abnehmen, fingerdick auf einen Teller streichen, kurz abkühlen lassen und in Sticks schneiden; Soße grob zerdrückt zum Dippen, mit 1 TL Rapsöl
+  konsistenz_form: Bulgur weich gegart mit etwas Soße vermengen und zu kleinen Bällchen drücken oder auf den Vorladelöffel geben; Soße grob zerdrückt, mit 1 TL Rapsöl
   weglassen: Brühpulver, Salz, ganze Walnüsse (nur fein gemahlen)
 - alter_monate: 9–12
   was_abzweigen: Soße und Nudeln
   wann: vor Brühpulver und Salz
-  konsistenz_form: Soße stückiger, Polenta als Sticks oder weich vom Löffel
+  konsistenz_form: Soße stückiger, Bulgur locker mit der Soße gemischt
   weglassen: Brühpulver, Salz
 - alter_monate: 12+
   was_abzweigen: Familienportion
@@ -342,14 +342,14 @@ quellen:
   titel: 'Max Rubner-Institut: Bundeslebensmittelschlüssel (BLS), seit 12/2025 kostenfrei'
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
-kcal_pro_portion: 689
+kcal_pro_portion: 681
 ---
 
 ## Zubereitung kurz
 
 1. Gemüse fein würfeln (Zerkleinerer) und anschwitzen, Tomatenmark mitrösten.
 2. Linsen, Tomaten und Wasser dazu, 15 Min köcheln.
-3. Parallel Polenta einrühren und quellen lassen.
+3. Parallel Bulgur garen.
 4. Kinderportion abnehmen, dann abschmecken.
 
 ## Zubereitung ausführlich
@@ -357,12 +357,12 @@ kcal_pro_portion: 689
 1. {{zwiebel}}, {{knoblauch}}, {{moehren}} und optional {{staudensellerie}} fein würfeln, am schnellsten im Zerkleinerer mit 3–4 kurzen Impulsen.
 2. {{rapsoel}} im Topf erhitzen, Gemüse 5 Min bei mittlerer Hitze anschwitzen. {{tomatenmark}} 1 Min mitrösten.
 3. {{rote_linsen}} kurz abspülen, mit {{tomaten_gehackt}}, {{wasser}} und {{oregano}} dazugeben und aufkochen. Offen bei kleiner bis mittlerer Hitze 15 Min köcheln, ab und zu rühren, bis die Linsen zerfallen. Bei Bedarf Wasser nachgießen.
-4. Parallel {{wasser_polenta}} aufkochen, {{polenta}} unter Rühren einrieseln lassen und bei kleiner Hitze 5–10 Min quellen lassen (Packungsangabe), dabei ab und zu rühren.
-5. **Kinderportion von Soße und Polenta abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, optional {{balsamico}} und fein gemahlene {{walnuesse}} in die Soße rühren, {{olivenoel}} und {{salz}} in die Polenta.
+4. Parallel {{bulgur}} kurz abspülen, mit {{wasser_bulgur}} aufkochen und zugedeckt bei kleinster Hitze 10–12 Min quellen lassen, bis das Wasser aufgesogen ist (Packungsangabe). Für die Kinderportion lieber einen Schuss Wasser mehr, dann wird er weicher.
+5. **Kinderportion von Soße und Bulgur abnehmen.** Dann {{gemuesebruehpulver}}, {{pfeffer}}, optional {{balsamico}} und fein gemahlene {{walnuesse}} in die Soße rühren, {{olivenoel}} und {{salz}} unter den Bulgur.
 
 ## Nährstoffe
 
-Rote Linsen liefern Eisen, Eiweiß und Zink; die Tomate bringt Vitamin C für die Eisenaufnahme. Walnüsse liefern Omega-3. Polenta ist glutenfrei und bringt Abwechslung zu Nudeln und Reis.
+Rote Linsen liefern Eisen, Eiweiß und Zink; die Tomate bringt Vitamin C für die Eisenaufnahme. Walnüsse liefern Omega-3. Bulgur ist Vollkornweizen: deutlich mehr Ballaststoffe und Eiweiß als Polenta, dazu Magnesium und Eisen.
 
 ## Tipp
 
@@ -370,6 +370,7 @@ Reste halten 2–3 Tage im Kühlschrank und lassen sich einfrieren. Für die Kin
 
 ## Entscheidungen
 
-- Polenta statt Nudeln, weil es dienstags in Woche A schon Nudeln gibt; Maisgrieß aus dem Vorrat ist in 10 Min fertig und als Sticks gut greifbar [q13].
+- Bulgur statt Nudeln, weil es dienstags in Woche A schon Nudeln gibt. Gegenüber Polenta ist Vollkorn-Bulgur nährstoffreicher, in 12 Min fertig und hat einen kleinen CO₂-Fußabdruck [q17].
+- Quinoa wäre ähnlich gesund und als Trockenware auch klimatisch unkritisch, wird für Kinder unter 2–3 Jahren aber wegen der Saponine nicht regelmäßig empfohlen [q21]. Für eine Runde ohne Kinderportion passt Quinoa genauso.
 - Linsenbolognese statt Chili sin Carne: deckt dieselbe Lücke (Hülsenfrüchte, Eisen) [q13].
 - Zerkleinerer statt Messer: spart Zeit, damit die 30 Minuten aktive Küchenzeit halten [q13].

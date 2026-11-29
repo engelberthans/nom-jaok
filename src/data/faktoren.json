@@ -641,13 +641,13 @@
   "mi": 2.42,
   "mi_basis": "~ Soja × 0,4"
  },
- "polenta": {
-  "co2": 0.7,
-  "co2_basis": "~ Nudeln (Getreideerzeugnis)",
-  "mi": 3.85,
-  "mi_basis": "~ Körnermais"
+ "bulgur": {
+  "co2": 0.6,
+  "co2_basis": "Bulgur",
+  "mi": 3.54,
+  "mi_basis": "~ Weizen"
  },
- "wasser_polenta": {
+ "wasser_bulgur": {
   "co2": 0.0,
   "co2_basis": "Leitungswasser",
   "mi": 0,

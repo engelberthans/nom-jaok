@@ -324,6 +324,6 @@ Der Tofu wird am besten, wenn er in Ruhe braten darf und nicht ständig gerührt
 
 ## Entscheidungen
 
-- Die „Fleischsoße“ ist der Nudeltag in Woche A; die Linsenbolognese wandert dafür mit Polenta auf Donnerstag [q13].
+- Die „Fleischsoße“ ist der Nudeltag in Woche A; die Linsenbolognese wandert dafür mit Bulgur auf Donnerstag [q13].
 - Sojasoße kommt erst nach dem Abzweigen dazu, weil sie sehr salzig ist [q13].
 - Vegetarischer Hartkäse statt Parmesan, weil Parmesan mit tierischem Lab hergestellt wird [q13].

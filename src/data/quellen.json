@@ -98,5 +98,10 @@
   "titel": "Annahme Kinderportion im 1. Lebensjahr",
   "herkunft": "eigene Schätzung",
   "wofuer": "Beikost-Anteil am Abendessen 6–12 Monate; Milch bleibt Hauptnahrung"
+ },
+ "q21": {
+  "titel": "Forschungsinstitut für Kinderernährung / Expertenforum: Quinoa und Amaranth für Kleinkinder",
+  "herkunft": "https://www.rund-ums-baby.de/experten-forum/kochen-fuer-kinder/quinoa-und-buchweizen__1225855",
+  "wofuer": "Quinoa wegen Saponinen regelmäßig erst ab dem 2./3. Lebensjahr"
  }
 }
