@@ -26,7 +26,7 @@ const base = import.meta.env.BASE_URL;
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
-  <body style={akzent ? `--akzent:${akzent}` : undefined}>
+  <body class="oben" style={akzent ? `--akzent:${akzent}` : undefined}>
     <header class="kopf">
       <a class="logo" href={base} aria-label="Zum heutigen Gericht" set:html={logo} />
       <button class="menue-knopf" aria-expanded="false" aria-controls="menue">
@@ -96,6 +96,7 @@ const base = import.meta.env.BASE_URL;
       function kopf() {
         const y = scrollY, d = y - letzte;
         body.classList.toggle('gescrollt', y > 4);
+        body.classList.toggle('oben', y < 80);
         if (body.classList.contains('menue-offen')) { letzte = y; return; }
         if (y < 80) body.classList.remove('kopf-zu');
         else if (d > 0) { weg += d; if (weg > 24) body.classList.add('kopf-zu'); }

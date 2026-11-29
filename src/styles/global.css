@@ -57,9 +57,14 @@ button { font: inherit; color: inherit; }
   font: 400 14px/1 var(--mono); color: var(--tinte);
   background: color-mix(in oklab, var(--papier) 86%, transparent);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  transition: opacity .35s var(--weich), transform .45s var(--weich);
+  transition: opacity .35s var(--weich), transform .45s var(--weich), width .35s var(--weich), border-radius .35s var(--weich), padding .35s var(--weich);
 }
 body.kopf-zu:not(.menue-offen) .menue-knopf { opacity: 0; transform: translateY(-14px); pointer-events: none; }
+/* Unterhalb des Seitenanfangs nur das Icon in einem runden Feld */
+.menue-knopf .wort { transition: opacity .25s, max-width .35s var(--weich); max-width: 6em; overflow: hidden; white-space: nowrap; }
+body:not(.oben):not(.menue-offen) .menue-knopf { width: 44px; padding: 0; justify-content: center; gap: 0; border-radius: 50%; right: var(--rand); box-shadow: 0 0 0 1px var(--linie); }
+body:not(.oben):not(.menue-offen) .menue-knopf .wort { opacity: 0; max-width: 0; }
+body:not(.oben):not(.menue-offen) .menue-knopf .zu { right: 12px; }
 .menue-knopf .icon { transition: opacity .25s, transform .35s var(--weich); }
 .menue-knopf .zu { position: absolute; right: 12px; top: calc(50% - 10px); opacity: 0; transform: rotate(-45deg); }
 body.menue-offen .menue-knopf .auf { opacity: 0; transform: rotate(45deg); }
@@ -224,7 +229,8 @@ details > div { padding: 0 0 16px; }
 .zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 
 /* Quellen */
-ol.quellen { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
+ol.quellen { list-style: none; padding: 0; margin: 0 0 8px; font-size: 14.5px; }
+.quellen-box { border-top: 1px dashed var(--linie); }
 ol.quellen li { padding: 10px 0; border-bottom: 1px dashed var(--linie); display: grid; grid-template-columns: 2.4rem 1fr; gap: 8px; scroll-margin-top: 140px; }
 ol.quellen li:target { background: var(--akzent-hauch); }
 ol.quellen .nr { font: 500 13px/1.6 var(--mono); color: var(--leise); }

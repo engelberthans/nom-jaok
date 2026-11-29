@@ -195,17 +195,20 @@ const abschnitte = [
     </section>
 
     <section id="quellen" class="rv">
-      <h2>Quellen</h2>
-      <ol class="quellen">
-        {qs.map((q) => (
-          <li id={q.id}>
-            <span class="nr">{q.id.slice(1)}</span>
-            <span>{q.titel}
-              {q.herkunft.startsWith('http') ? <small><a href={q.herkunft} rel="noopener">{q.herkunft.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]}</a> · {q.wofuer}</small> : <small>{q.herkunft} · {q.wofuer}</small>}
-            </span>
-          </li>
-        ))}
-      </ol>
+      <h2>Quellen &amp; Entscheidungen</h2>
+      <details class="quellen-box">
+        <summary>{qs.length} Quellen</summary>
+        <ol class="quellen">
+          {qs.map((q) => (
+            <li id={q.id}>
+              <span class="nr">{q.id.slice(1)}</span>
+              <span>{q.titel}
+                {q.herkunft.startsWith('http') ? <small><a href={q.herkunft} rel="noopener">{q.herkunft.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]}</a> · {q.wofuer}</small> : <small>{q.herkunft} · {q.wofuer}</small>}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </details>
       {T['Entscheidungen'] && (
         <details>
           <summary>Entscheidungen zu diesem Gericht</summary>
@@ -306,6 +309,19 @@ const abschnitte = [
       if (a) { const ul = a.closest('ul'); ul.scrollTo({ left: a.parentElement.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' }); }
     }), { rootMargin: '-35% 0px -60% 0px' });
     document.querySelectorAll('article section[id]').forEach((s) => spy.observe(s));
+
+    // Ein Verweis wie [6] klappt die Quellen auf und springt zur Quelle
+    function quelleOeffnen(hash) {
+      if (!/^#q\d+$/.test(hash)) return;
+      const li = document.querySelector(hash); if (!li) return;
+      li.closest('details').open = true;
+      requestAnimationFrame(() => li.scrollIntoView({ block: 'center', behavior: 'smooth' }));
+    }
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#q"]'); if (!a || !/^#q\d+$/.test(a.hash)) return;
+      e.preventDefault(); history.replaceState(null, '', a.hash); quelleOeffnen(a.hash);
+    });
+    quelleOeffnen(location.hash);
 
     zeichnen(false);
   </script>
