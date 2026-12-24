@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import fs from 'node:fs';
+import path from 'node:path';
 import Icon from '../components/Icon.astro';
 import { REZEPTE, SAISON, STUFEN, standard, md, kalorien, nachhaltigkeit, quellen } from '../lib/rezepte.js';
 import { teile, faktor, kg } from '../lib/menge.js';
@@ -20,7 +22,17 @@ const oeko = nachhaltigkeit(r);
 const qs = quellen(r);
 const altTitel = Object.keys(T).find((k) => /Alternative/.test(k));
 const babyStufe = (id) => r.baby.find((b) => b.alter_monate === id);
-const posterDatei = r.poster_datei; // später: SVG unter /poster/<slug>.svg
+const posterDatei = r.poster_datei;
+// SVG inline einbetten, damit die Rieseln-Animation per Script gestartet werden kann
+const esc = (t) => String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+let posterSvg = null;
+if (posterDatei) {
+  try {
+    posterSvg = fs.readFileSync(path.join(process.cwd(), 'public', 'poster', posterDatei), 'utf8')
+      .replace(/^<\?xml[^>]*>\s*/, '')
+      .replace(/aria-label="[^"]*"/, `aria-label="${esc(r.poster_alt || r.name)}"`);
+  } catch { posterSvg = null; }
+}
 const eckdaten = [`aktiv ${r.zeit_aktiv_min} min`, `gesamt ${r.zeit_gesamt_min} min`, ...(r.geraete || [])].join(' · ');
 const tageslabel = r.woche === 'X' ? 'Alternative' : `Woche ${r.woche} · ${r.wochentag}`;
 
@@ -49,7 +61,9 @@ const abschnitte = [
 
     <figure class="poster">
       {posterDatei
-        ? <img src={`${import.meta.env.BASE_URL}poster/${posterDatei}`} alt={r.poster_alt || r.name} loading="eager" />
+        ? (posterSvg
+            ? <div class="poster-svg" set:html={posterSvg} />
+            : <img src={`${import.meta.env.BASE_URL}poster/${posterDatei}`} alt={r.poster_alt || r.name} loading="eager" />)
         : <div class="platzhalter" role="img" aria-label={`Poster ${r.name} folgt`}><span>{r.id} · poster folgt</span></div>}
     </figure>
 
@@ -218,6 +232,18 @@ const abschnitte = [
     </section>
   </article>
 
+  <script>
+    // Poster: Zutaten rieseln einmal ins Kochgeschirr, sobald das Bild sichtbar ist; Tippen wiederholt es.
+    const svg = document.querySelector('.poster-svg svg');
+    if (svg) {
+      const los = () => { svg.classList.remove('an'); void svg.getBoundingClientRect(); svg.classList.add('an'); };
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { los(); io.disconnect(); } }, { threshold: 0.4 });
+        io.observe(svg);
+      } else los();
+      svg.addEventListener('click', los);
+    }
+  </script>
   <script type="application/json" id="rezept-daten" set:html={JSON.stringify(daten)} />
   <script>
     import { teile, text, html, faktor } from '../lib/menge.js';

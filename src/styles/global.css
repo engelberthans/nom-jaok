@@ -110,6 +110,7 @@ h1 {
 
 .poster { margin: 0 calc(var(--rand) * -1) 28px; position: relative; }
 .poster img { display: block; width: 100%; aspect-ratio: 1123 / 1587; }
+.poster-svg svg { display: block; width: 100%; height: auto; aspect-ratio: 1123 / 1587; cursor: pointer; }
 .poster .platzhalter { width: 100%; aspect-ratio: 1123 / 1587; }
 .platzhalter {
   background: var(--akzent-hauch); position: relative; overflow: hidden;
