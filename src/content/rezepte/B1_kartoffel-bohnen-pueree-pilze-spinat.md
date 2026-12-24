@@ -275,6 +275,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 682
+poster_datei: kartoffel-bohnen-pueree-pilze-spinat.svg
+poster_alt: "Illustration zu Kartoffel-Bohnen-Püree mit Pilzen und Spinat: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

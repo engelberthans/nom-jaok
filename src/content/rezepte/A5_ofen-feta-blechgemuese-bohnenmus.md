@@ -355,6 +355,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 710
+poster_datei: ofen-feta-blechgemuese-bohnenmus.svg
+poster_alt: "Illustration zu Ofen-Feta mit Blechgemüse und Bohnenmus: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

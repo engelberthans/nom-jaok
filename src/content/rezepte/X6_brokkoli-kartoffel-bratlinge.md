@@ -255,6 +255,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 719
+poster_datei: brokkoli-kartoffel-bratlinge.svg
+poster_alt: "Illustration zu Brokkoli-Kartoffel-Bratlinge aus dem Ofen: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

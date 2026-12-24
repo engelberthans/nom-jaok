@@ -329,6 +329,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 706
+poster_datei: hirsotto-brokkoli.svg
+poster_alt: "Illustration zu Hirsotto mit Brokkoli: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

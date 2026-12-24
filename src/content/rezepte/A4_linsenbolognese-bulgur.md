@@ -343,6 +343,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 681
+poster_datei: linsenbolognese-bulgur.svg
+poster_alt: "Illustration zu Linsenbolognese mit Bulgur: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

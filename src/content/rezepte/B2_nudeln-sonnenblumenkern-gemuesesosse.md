@@ -307,6 +307,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 742
+poster_datei: nudeln-sonnenblumenkern-gemuesesosse.svg
+poster_alt: "Illustration zu Nudeln mit Sonnenblumenkern-Gemüsesoße: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

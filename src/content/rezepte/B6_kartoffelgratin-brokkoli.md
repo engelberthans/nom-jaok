@@ -270,6 +270,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 795
+poster_datei: kartoffelgratin-brokkoli.svg
+poster_alt: "Illustration zu Kartoffelgratin pur, mit Brokkoli und grünem Salat: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

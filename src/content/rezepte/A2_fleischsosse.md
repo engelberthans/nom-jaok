@@ -294,6 +294,8 @@ quellen:
   url_oder_herkunft: 'Herkunft: Allgemeinwissen Claude'
   wofuer: Saisonvarianten
 kcal_pro_portion: 782
+poster_datei: fleischsosse.svg
+poster_alt: "Illustration zu „Fleischsoße“ mit Räuchertofu und Vollkornnudeln: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz

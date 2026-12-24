@@ -9,7 +9,6 @@ zeit_aktiv_min: 20
 zeit_gesamt_min: 25
 status: Optionales Gericht, nicht im festen Rhythmus
 herkunft: inspiriert von Tantanmen (Nr. 36) bei Mosch Mosch
-poster: Dateien im Drive-Ordner „_web/poster“ (X1_gemuese-tantanmen.*)
 geraete:
 - Topf (Brühe)
 - Topf (Nudeln)
@@ -337,6 +336,8 @@ quellen:
   url_oder_herkunft: https://www.mri.bund.de/en/institutes/nutritional-behaviour/translate-to-english-arbeitsbereiche/german-nutrient-database-bundeslebensmittelschluessel-bl/
   wofuer: kcal-Richtwerte
 kcal_pro_portion: 770
+poster_datei: gemuese-tantanmen.svg
+poster_alt: "Illustration zu Schnelle Gemüse-Tantanmen: Zutaten von oben – roh, dann in Schnittgröße – bis ins Kochgeschirr."
 ---
 
 ## Zubereitung kurz
