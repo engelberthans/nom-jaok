@@ -6,8 +6,8 @@ import { REZEPTE, plan, alternativen } from '../lib/rezepte.js';
 // Alle Rezepte kompakt für das Skript: Zutaten (inkl. Saison) und Saison-Ersetzungen
 const rezepte = Object.fromEntries(REZEPTE.map((r) => [r.slug, {
   id: r.id, name: r.name, basis: r.portionen_basis,
-  zutaten: r.zutaten.map((z) => ({ name: z.name, menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, gruppe: z.gruppe, optional: !!z.optional })),
-  saison: Object.fromEntries(Object.entries(r.saison || {}).map(([k, b]) => [k, (b.zutaten || []).map((z) => ({ name: z.name, menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, ersetzt: z.ersetzt || null }))])),
+  zutaten: r.zutaten.map((z) => ({ name: z.name, menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, gruppe: z.gruppe, optional: !!z.optional, g: z.gewicht_g || null })),
+  saison: Object.fromEntries(Object.entries(r.saison || {}).map(([k, b]) => [k, (b.zutaten || []).map((z) => ({ name: z.name, menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, ersetzt: z.ersetzt || null, g: z.gewicht_g || null }))])),
 }]));
 const daten = { rezepte, plan: plan(), alternativen: alternativen().map((r) => r.slug) };
 const base = import.meta.env.BASE_URL;
@@ -51,11 +51,11 @@ const base = import.meta.env.BASE_URL;
         <button type="button" data-v={n} aria-pressed={n === 3 ? 'true' : 'false'} aria-label={`${n} ${n === 1 ? 'Tag' : 'Tage'}`}>{n}<small>{n === 1 ? 'Tag' : 'Tage'}</small></button>
       ))}
     </div>
+    <p class="zusatz bis" aria-live="polite"></p>
 
     <section class="tage-block">
       <h2>Gerichte</h2>
       <ul class="tage" aria-live="polite"></ul>
-      <p class="zusatz">Ein Gericht lässt sich gegen eine Alternative tauschen.</p>
     </section>
 
     <section>
@@ -70,7 +70,7 @@ const base = import.meta.env.BASE_URL;
         <button type="button" class="kopieren" data-kopieren="grund"><Icon name="copy" size={16} class="i-copy" /><Icon name="checkmark" size={16} class="i-ok" /><span>Liste kopieren</span></button>
       </div>
       <ul class="zutaten" data-liste="grund"></ul>
-      <p class="zusatz">Mengen gleicher Zutaten sind zusammengezählt, Saisonvorschläge eingerechnet. Kopiert wird eine Zutat pro Zeile, so lässt sich die Liste direkt in Apple Erinnerungen einfügen.</p>
+      <p class="zusatz">Mengen gleicher Zutaten sind zusammengezählt, Saisonvorschläge eingerechnet.</p>
     </section>
   </article>
 
@@ -81,11 +81,14 @@ const base = import.meta.env.BASE_URL;
     import { stufeFuer } from '../data/kinder.js';
     import { berlinHeute, isoWoche } from '../lib/heute.js';
     import { saisonFuer } from '../lib/saison.js';
+    import { rang } from '../data/kategorien.js';
 
+    const OHNE = new Set(['wasser', 'wasser_bulgur']); // Leitungswasser kommt nicht auf die Liste
     const D = JSON.parse(document.getElementById('einkauf-daten').textContent);
     const BASE = window.__BASE || '/';
     const heute = berlinHeute();
     const WT = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
+    const WT_LANG = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'];
     const lies = (k) => { try { return sessionStorage.getItem(k); } catch { return null; } };
     const schreib = (k, v) => { try { sessionStorage.setItem(k, v); } catch {} };
     const zahlAus = (k, d, min) => { const v = Number(lies(k)); return lies(k) !== null && Number.isFinite(v) && v >= min ? v : d; };
@@ -105,7 +108,7 @@ const base = import.meta.env.BASE_URL;
       const y = d.getUTCFullYear(), m = d.getUTCMonth() + 1, t = d.getUTCDate();
       const { kw, wochentag } = isoWoche(y, m, t);
       const woche = kw % 2 === 1 ? 'A' : 'B';
-      return { tag, m, datum: `${t}.${m}.`, wt: WT[wochentag], woche, slug: D.plan[woche][wochentag] };
+      return { tag, m, datum: `${t}.${m}.`, wt: WT[wochentag], wtLang: WT_LANG[wochentag], woche, slug: D.plan[woche][wochentag] };
     }
 
     // Kleines Datum unter heute / morgen / übermorgen
@@ -131,10 +134,14 @@ const base = import.meta.env.BASE_URL;
         const sz = r.saison[saisonFuer(t.m)] || [];
         const ersetzt = new Set(sz.map((z) => z.ersetzt).filter(Boolean));
         const add = (gruppe, z) => {
-          const k = z.name + '|' + z.einheit;
-          const alt = listen[gruppe].get(k);
-          if (alt) alt.menge += z.menge * f;
-          else listen[gruppe].set(k, { ...z, menge: z.menge * f });
+          if (OHNE.has(z.name)) return;
+          const alt = listen[gruppe].get(z.name);
+          if (!alt) { listen[gruppe].set(z.name, { ...z, menge: z.menge * f, g: z.g ? z.g * f : null }); return; }
+          if (alt.einheit === z.einheit) { alt.menge += z.menge * f; if (alt.g != null && z.g) alt.g += z.g * f; return; }
+          // gleiche Zutat, andere Einheit: über das Gewicht in Gramm zusammenführen
+          if (alt.g != null && z.g) { alt.g += z.g * f; alt.menge = alt.g; alt.einheit = 'g'; alt.anzeige_plural = null; return; }
+          const k = z.name + '|' + z.einheit, b = listen[gruppe].get(k);
+          if (b) b.menge += z.menge * f; else listen[gruppe].set(k, { ...z, menge: z.menge * f });
         };
         const namen = new Set(r.zutaten.map((z) => z.name));
         for (const z of r.zutaten) {
@@ -143,7 +150,7 @@ const base = import.meta.env.BASE_URL;
         }
         for (const z of sz) if (!namen.has(z.name)) add('einkaufen', z);
       }
-      const sortiert = (m) => [...m.values()].sort((a, b) => a.anzeige.localeCompare(b.anzeige, 'de'));
+      const sortiert = (m) => [...m.values()].sort((a, b) => rang(a.name) - rang(b.name) || a.anzeige.localeCompare(b.anzeige, 'de'));
       return { einkaufen: sortiert(listen.einkaufen), grund: sortiert(listen.grund) };
     }
 
@@ -165,6 +172,8 @@ const base = import.meta.env.BASE_URL;
       }));
       // Tage
       const liste = tage();
+      const letzter = liste[liste.length - 1];
+      document.querySelector('.bis').textContent = `bis ${letzter.wtLang}, ${letzter.datum}`;
       document.querySelector('.tage').innerHTML = liste.map((t) => {
                 const opts = [t.slug, ...D.alternativen.filter((s) => s !== t.slug)].map((s) =>
           `<option value="${s}"${s === t.gewaehlt ? ' selected' : ''}>${esc(s === t.slug ? (t.gewaehlt === t.slug ? 'tauschen …' : 'zurück: ' + D.rezepte[s].name) : D.rezepte[s].name)}</option>`).join('');
