@@ -40,6 +40,7 @@ const jahr = new Date().toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin',
       <nav aria-label="Gerichte">
         <ul>
           <li style={`--i:${i++}`}><a class="heute-link" href={base}><span class="tag">→</span><span class="n">Heute</span></a></li>
+          <li style={`--i:${i++}`}><a href={`${base}einkaufsliste/`} aria-current={aktuell === 'einkaufsliste' ? 'page' : undefined}><span class="tag">≡</span><span class="n">Einkaufsliste</span></a></li>
         </ul>
         {gruppen.map((g) => (
           <>

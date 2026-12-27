@@ -1,0 +1,220 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { REZEPTE, plan, alternativen } from '../lib/rezepte.js';
+
+// Alle Rezepte kompakt für das Skript: Zutaten (inkl. Saison) und Saison-Ersetzungen
+const rezepte = Object.fromEntries(REZEPTE.map((r) => [r.slug, {
+  id: r.id, name: r.name, basis: r.portionen_basis,
+  zutaten: r.zutaten.map((z) => ({ name: z.name, menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, gruppe: z.gruppe, optional: !!z.optional })),
+  saison: Object.fromEntries(Object.entries(r.saison || {}).map(([k, b]) => [k, (b.zutaten || []).map((z) => ({ name: z.name, menge: z.menge, einheit: z.einheit, anzeige: z.anzeige, anzeige_plural: z.anzeige_plural || null, ersetzt: z.ersetzt || null }))])),
+}]));
+const daten = { rezepte, plan: plan(), alternativen: alternativen().map((r) => r.slug) };
+const base = import.meta.env.BASE_URL;
+---
+<Base titel="Einkaufsliste" aktuell="einkaufsliste" beschreibung="Einkaufsliste für mehrere Tage aus unserem Essensplan.">
+  <article class="einkauf">
+    <div class="kennung"><span>Einkaufsliste</span><span>mehrere Tage</span></div>
+    <h1>Einkaufsliste</h1>
+
+    <noscript><p class="hinweis">Diese Seite braucht JavaScript. Die Zutaten stehen sonst bei jedem Gericht.</p></noscript>
+
+    <div class="portionen">
+      <div class="zaehler">
+        <span class="wer">Erwachsene</span>
+        <span class="stepper" data-wer="erwachsene">
+          <button type="button" data-d="-1" aria-label="Eine erwachsene Person weniger"><Icon name="subtract" /></button>
+          <output aria-live="polite">2</output>
+          <button type="button" data-d="1" aria-label="Eine erwachsene Person mehr"><Icon name="add" /></button>
+        </span>
+      </div>
+      <div class="zaehler">
+        <span class="wer">Kinder<small class="kind-label"></small></span>
+        <span class="stepper" data-wer="kinder">
+          <button type="button" data-d="-1" aria-label="Ein Kind weniger"><Icon name="subtract" /></button>
+          <output aria-live="polite">1</output>
+          <button type="button" data-d="1" aria-label="Ein Kind mehr"><Icon name="add" /></button>
+        </span>
+      </div>
+    </div>
+
+    <h3 id="ab-titel">Ab</h3>
+    <div class="wahl" role="group" aria-labelledby="ab-titel" data-wahl="ab">
+      {['heute', 'morgen', 'übermorgen'].map((t, i) => (
+        <button type="button" data-v={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t}<small></small></button>
+      ))}
+    </div>
+
+    <h3 id="dauer-titel">Für</h3>
+    <div class="wahl wahl-7" role="group" aria-labelledby="dauer-titel" data-wahl="dauer">
+      {[1, 2, 3, 4, 5, 6, 7].map((n) => (
+        <button type="button" data-v={n} aria-pressed={n === 3 ? 'true' : 'false'} aria-label={`${n} ${n === 1 ? 'Tag' : 'Tage'}`}>{n}<small>{n === 1 ? 'Tag' : 'Tage'}</small></button>
+      ))}
+    </div>
+
+    <section class="tage-block">
+      <h2>Gerichte</h2>
+      <ul class="tage" aria-live="polite"></ul>
+      <p class="zusatz">Ein Gericht lässt sich gegen eine Alternative tauschen.</p>
+    </section>
+
+    <section>
+      <h2>Zutaten</h2>
+      <div class="gruppe-kopf">
+        <h3>Einkaufen</h3>
+        <button type="button" class="kopieren" data-kopieren="einkaufen"><Icon name="copy" size={16} class="i-copy" /><Icon name="checkmark" size={16} class="i-ok" /><span>Liste kopieren</span></button>
+      </div>
+      <ul class="zutaten" data-liste="einkaufen"></ul>
+      <div class="gruppe-kopf">
+        <h3>Grundzutaten</h3>
+        <button type="button" class="kopieren" data-kopieren="grund"><Icon name="copy" size={16} class="i-copy" /><Icon name="checkmark" size={16} class="i-ok" /><span>Liste kopieren</span></button>
+      </div>
+      <ul class="zutaten" data-liste="grund"></ul>
+      <p class="zusatz">Mengen gleicher Zutaten sind zusammengezählt, Saisonvorschläge eingerechnet. Kopiert wird eine Zutat pro Zeile, so lässt sich die Liste direkt in Apple Erinnerungen einfügen.</p>
+    </section>
+  </article>
+
+  <script type="application/json" id="einkauf-daten" set:html={JSON.stringify(daten)} />
+  <script define:vars={{ base }} is:inline>window.__BASE = base;</script>
+  <script>
+    import { teile, text, faktor } from '../lib/menge.js';
+    import { stufeFuer } from '../data/kinder.js';
+    import { berlinHeute, isoWoche } from '../lib/heute.js';
+    import { saisonFuer } from '../lib/saison.js';
+
+    const D = JSON.parse(document.getElementById('einkauf-daten').textContent);
+    const BASE = window.__BASE || '/';
+    const heute = berlinHeute();
+    const WT = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
+    const lies = (k) => { try { return sessionStorage.getItem(k); } catch { return null; } };
+    const schreib = (k, v) => { try { sessionStorage.setItem(k, v); } catch {} };
+    const zahlAus = (k, d, min) => { const v = Number(lies(k)); return lies(k) !== null && Number.isFinite(v) && v >= min ? v : d; };
+
+    const st = {
+      erwachsene: zahlAus('erw', 2, 1),
+      kinder: zahlAus('kind', 1, 0),
+      ab: zahlAus('ek-ab', 0, 0),
+      dauer: zahlAus('ek-dauer', 3, 1),
+    };
+    let tausch = {};
+    try { tausch = JSON.parse(lies('ek-tausch') || '{}'); } catch {}
+
+    // Tageszahl (Tage seit 1.1.1970) -> Datum, Wochentag, Woche A/B, Plan-Gericht
+    function tagInfo(tag) {
+      const d = new Date(tag * 864e5);
+      const y = d.getUTCFullYear(), m = d.getUTCMonth() + 1, t = d.getUTCDate();
+      const { kw, wochentag } = isoWoche(y, m, t);
+      const woche = kw % 2 === 1 ? 'A' : 'B';
+      return { tag, m, datum: `${t}.${m}.`, wt: WT[wochentag], woche, slug: D.plan[woche][wochentag] };
+    }
+
+    // Kleines Datum unter heute / morgen / übermorgen
+    document.querySelectorAll('[data-wahl="ab"] button').forEach((b) => {
+      b.querySelector('small').textContent = tagInfo(heute.tag + Number(b.dataset.v)).datum;
+    });
+
+    function tage() {
+      return Array.from({ length: st.dauer }, (_, i) => {
+        const info = tagInfo(heute.tag + st.ab + i);
+        const slug = tausch[info.tag] && D.rezepte[tausch[info.tag]] ? tausch[info.tag] : info.slug;
+        return { ...info, gewaehlt: slug };
+      });
+    }
+
+    // Zutaten aller Tage zusammenzählen (gleicher Name + gleiche Einheit = eine Zeile)
+    function sammeln(liste) {
+      const listen = { einkaufen: new Map(), grund: new Map() };
+      for (const t of liste) {
+        const r = D.rezepte[t.gewaehlt]; if (!r) continue;
+        const stufe = stufeFuer(t.tag);
+        const f = faktor(st.erwachsene, st.kinder, stufe.anteil, r.basis);
+        const sz = r.saison[saisonFuer(t.m)] || [];
+        const ersetzt = new Set(sz.map((z) => z.ersetzt).filter(Boolean));
+        const add = (gruppe, z) => {
+          const k = z.name + '|' + z.einheit;
+          const alt = listen[gruppe].get(k);
+          if (alt) alt.menge += z.menge * f;
+          else listen[gruppe].set(k, { ...z, menge: z.menge * f });
+        };
+        const namen = new Set(r.zutaten.map((z) => z.name));
+        for (const z of r.zutaten) {
+          if (z.optional || ersetzt.has(z.name)) continue;
+          add(z.gruppe === 'einkaufen' ? 'einkaufen' : 'grund', z);
+        }
+        for (const z of sz) if (!namen.has(z.name)) add('einkaufen', z);
+      }
+      const sortiert = (m) => [...m.values()].sort((a, b) => a.anzeige.localeCompare(b.anzeige, 'de'));
+      return { einkaufen: sortiert(listen.einkaufen), grund: sortiert(listen.grund) };
+    }
+
+    let aktuell = { einkaufen: [], grund: [] };
+    const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+    function zeichnen() {
+      // Zähler
+      document.querySelectorAll('.stepper').forEach((s) => {
+        const v = st[s.dataset.wer];
+        s.querySelector('output').textContent = v;
+        s.querySelector('[data-d="-1"]').disabled = s.dataset.wer === 'erwachsene' ? v <= 1 : v <= 0;
+        s.querySelector('[data-d="1"]').disabled = v >= 8;
+      });
+      document.querySelector('.kind-label').textContent = stufeFuer(heute.tag + st.ab).label;
+      // Auswahlknöpfe
+      document.querySelectorAll('[data-wahl]').forEach((g) => g.querySelectorAll('button').forEach((b) => {
+        b.setAttribute('aria-pressed', String(Number(b.dataset.v) === st[g.dataset.wahl]));
+      }));
+      // Tage
+      const liste = tage();
+      document.querySelector('.tage').innerHTML = liste.map((t) => {
+                const opts = [t.slug, ...D.alternativen.filter((s) => s !== t.slug)].map((s) =>
+          `<option value="${s}"${s === t.gewaehlt ? ' selected' : ''}>${esc(s === t.slug ? (t.gewaehlt === t.slug ? 'tauschen …' : 'zurück: ' + D.rezepte[s].name) : D.rezepte[s].name)}</option>`).join('');
+        return `<li><span class="tag-datum">${t.wt}<small>${t.datum}</small></span>
+          <span class="tag-gericht"><a href="${BASE}${t.gewaehlt}/">${esc(D.rezepte[t.gewaehlt].name)}</a>
+          <label class="tausch"><select data-tag="${t.tag}" aria-label="Gericht für ${t.wt} ${t.datum}">${opts}</select></label></span></li>`;
+      }).join('');
+      // Zutaten
+      aktuell = sammeln(liste);
+      for (const g of ['einkaufen', 'grund']) {
+        document.querySelector(`[data-liste="${g}"]`).innerHTML = aktuell[g].map((z) => {
+          const t = teile(z, 1);
+          return `<li><span class="menge">${esc([t.menge, t.einheit].filter(Boolean).join(' '))}</span><span class="name">${esc(t.name)}</span></li>`;
+        }).join('');
+      }
+    }
+
+    document.querySelectorAll('.stepper button').forEach((b) => b.addEventListener('click', () => {
+      const wer = b.closest('.stepper').dataset.wer;
+      st[wer] = Math.max(wer === 'erwachsene' ? 1 : 0, Math.min(8, st[wer] + Number(b.dataset.d)));
+      schreib(wer === 'erwachsene' ? 'erw' : 'kind', st[wer]);
+      zeichnen();
+    }));
+    document.querySelectorAll('[data-wahl]').forEach((g) => g.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      st[g.dataset.wahl] = Number(b.dataset.v);
+      schreib(g.dataset.wahl === 'ab' ? 'ek-ab' : 'ek-dauer', st[g.dataset.wahl]);
+      zeichnen();
+    }));
+    document.querySelector('.tage').addEventListener('change', (e) => {
+      const s = e.target.closest('select'); if (!s) return;
+      const info = tagInfo(Number(s.dataset.tag));
+      if (s.value === info.slug) delete tausch[s.dataset.tag]; else tausch[s.dataset.tag] = s.value;
+      schreib('ek-tausch', JSON.stringify(tausch));
+      zeichnen();
+    });
+
+    // Kopieren: eine Zutat pro Zeile, für Apple Erinnerungen
+    document.querySelectorAll('[data-kopieren]').forEach((knopf) => knopf.addEventListener('click', async () => {
+      const zeilen = aktuell[knopf.dataset.kopieren].map((z) => text(z, 1)).join('\n');
+      try { await navigator.clipboard.writeText(zeilen); }
+      catch {
+        const ta = Object.assign(document.createElement('textarea'), { value: zeilen });
+        document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      }
+      const t = knopf.querySelector('span');
+      knopf.classList.add('ok'); t.textContent = 'kopiert';
+      setTimeout(() => { knopf.classList.remove('ok'); t.textContent = 'Liste kopieren'; }, 1800);
+    }));
+
+    zeichnen();
+  </script>
+</Base>

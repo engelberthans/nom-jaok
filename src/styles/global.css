@@ -184,6 +184,31 @@ h3 { font: 500 13px/1.3 var(--mono); color: var(--leise); margin: 22px 0 6px; le
 .gruppe-kopf { display: flex; justify-content: space-between; align-items: center; margin: 18px 0 4px; }
 .gruppe-kopf h3 { margin: 0; }
 
+/* Einkaufsliste */
+.wahl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 0 0 8px; }
+.wahl-7 { grid-template-columns: repeat(7, 1fr); }
+.wahl button {
+  appearance: none; background: transparent; border: 1px solid var(--linie); cursor: pointer; color: var(--tinte);
+  font: 400 15px/1.2 var(--sans); padding: 9px 4px 8px; display: flex; flex-direction: column; align-items: center; gap: 3px;
+  transition: background .2s, border-color .2s;
+}
+.wahl-7 button { font: 500 17px/1.1 var(--mono); }
+.wahl button small { font: 400 11.5px/1 var(--mono); color: var(--leise); }
+.wahl button:hover { border-color: var(--akzent-text); }
+.wahl button[aria-pressed='true'] { background: var(--akzent-hauch); border-color: var(--tinte); }
+.tage-block { padding-top: 32px; }
+.tage { list-style: none; margin: 0; padding: 0; }
+.tage li { display: grid; grid-template-columns: 4.9rem 1fr; gap: 12px; align-items: start; padding: 10px 0; border-bottom: 1px dashed var(--linie); }
+.tag-datum { font: 500 15px/1.4 var(--mono); display: flex; flex-direction: column; }
+.tag-datum small { font: 400 12px/1.3 var(--mono); color: var(--leise); }
+.tag-gericht { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tag-gericht a { color: var(--tinte); text-underline-offset: 3px; }
+.tausch select {
+  width: 100%; font: 400 13px/1.3 var(--mono); color: var(--leise); background: transparent;
+  border: 1px solid var(--linie); border-radius: 0; padding: 6px 8px;
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
 /* Text */
 .fliess p { margin: 0 0 12px; }
 .fliess ol, .fliess ul { margin: 0 0 14px; padding: 0; list-style: none; counter-reset: s; }
